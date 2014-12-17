@@ -1,0 +1,64 @@
+Welcome to the gsoc2015 wiki!
+
+This wiki page will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2015. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Questions should be posed to the google group gsoc-r@googlegroups.com! Everyone who wants to participate in Google Summer of Code with R should
+- join the low-traffic google group: gsoc-r@googlegroups.com
+- join the rstats-gsoc group so you can make edits to the wiki project table
+
+* TODO: update the old info below from 2013 to 2015
+
+* Overview of GSOC
+
+In short, each student will get paid $5000 to work on an R package for 3 months during the summer:
+
+    Mentors can add projects to this wiki page to give ideas to students.
+    Students should look at the list of projects and see if any project interests them. If so, email the project mentors to express your interest, and describe any prior experience. Students with ideas for R projects not listed below are encouraged to post a query on the gsoc-r google group.
+    Students will submit project applications directly to Google. The home page is http://www.google-melange.com/gsoc/homepage/google/gsoc2013
+    Google will award a certain number of student slots to the R project.
+    The GSOC-R administrators and mentors will rank projects in order of importance to the R project, and the top projects will be funded.
+    Students get paid $5000.
+    Mentors get code written for their project, but no money.
+
+Previous projects are listed on the soc08, soc09, soc10, soc11, and soc12 pages.
+Status and Timeline
+
+Note the org admins have a bit more work to do this year than last year from May 6 to May 27.
+
+    Mar 18: Mentoring organizations can begin submitting applications to Google.
+    Mar 29: Mentoring organizations application deadline.
+    Apr 8: List of accepted mentoring organizations published on the Google Summer of Code site.
+    Apr 22: Student application period opens.
+    May 3: Student application deadline.
+    May 6: Mentoring organizations should have requested slots via their profile in Melange by this point.
+    May 22: First round of de-duplication checks happens; organizations work together to try to resolve as many duplicates as possible.
+    May 24 07:00 UTC: All mentors must be signed up and all student proposals matched with a mentor. Student acceptance choice deadline.
+    May 24 19:00 UTC: IRC meeting to resolve any outstanding duplicate accepted students #gsoc.
+    May 27: Accepted student proposals announced on the Google Summer of Code site.
+    Jun 17: Coding begins.
+    Aug 2: Midterm evaluation deadline.
+    Sep 27: Final evaluation deadline.
+    Oct 19 & 20: Mentor summit.
+
+Project Ideas
+
+Project proposals are welcome, and should be added to the list below. However, each proposal has a big barrier to pass: it will to need explain why this particular project is of use to the community, and it will have to show how it can be achieved in three months. At a minimum, a submission should also include a review of related packages that address the same or similar problems and discuss how these packages are not sufficient to the task.
+Mentors 	Proposal 	Non-R languages? 	Status 	Students 	Results
+mentors 	Use this to add new proposals by copying the page content	languages 	status 	students 	results
+Y. Richet, backup John Nash 	Handle parallel (vectorized) objective functions in a new optimization wrapper package 	C 	ideas from last year 	two possible candidates 	
+Toby Dylan Hocking, Hadley Wickham, backup Yihui Xie 	Improve rendering of interactive, animated ggplots 	Javascript	found interested student 	Susan Vander Plas 	
+Toby Dylan Hocking, Paul Murrell 	Improve display of imported graphics 	Postscript, SVG, XML, C 	found interested student 	Simon Potter 	
+Kris Boudt, Jonathan Cornelissen 	highfrequency add inferential methods to highfrequency 		found interested student 	Giang Nguyen 	
+Joshua Ulrich, Michael Weylandt 	xtsExtra multi-type xts objects 		ideas from last year 		
+Claudia Beleites, Simon Fuller 	HyperSpec improve HyperSpec 		need student 		
+Claudia Beleites, Simon Fuller 	spectral unmixing 		found interested student 		
+Peter Carl 	Addressing IID Assumptions in Finance: Autocorrelation and Drawdowns in Performance Analysis 		need student 	multiple interested students 	
+Roger Bivand, Daniel McMillen 	A clean-room re-coding of Akima’s algorithm for interpolation thread on gsoc-r list 	C/C++ 	Need student application test		
+David Ardia, Brian Peterson 	Collection of functionality ported from the MATLAB code of Attilio Meucci 	Matlab 	need student 		
+Doug Martin, Guy Yollin, Brian Peterson 	Improve constraints, usability, graphics for PortfolioAnalytics 		need student 		
+(added by) Dirk Eddelbuettel (not mentoring) 	Port pymssql core to R and DBI as RMSSql 	C 	needs student and mentor 		
+Gergely Daróczi 	Reproducible statistical report templates in markdown 		found interested student 	Dániel Nagy 	
+Andreas Alfons 	robgpu Highly parallelized implementations of robust statistical procedures using CUDA 	C++, CUDA 	found interested student 	Roland Boubela 	
+Hans W Borchers 	Non-smooth Optimization — Implement different approaches for optimization of non-smooth functions, as often encountered in Engineering and Operations Research 	R, Matlab, C or Fortran 	one interested student, needs co-mentor 		
+pbdR Core Team 	Profiling Tools for Parallel Computing with R — Develop an MPI profiling package	C 	Need student 		
+Jae W. Lee, Jung Hoon Lee 	RIGHT: R-Interactive-Graphics-via-HTml 	HTML5, Javascript 	found interested student 	Chungha Sung 	
+Eric Zivot 	Factor Models for Return Series 				
+Javier Otegui 	Biodiversity data visualization in R 			Vijay Barve 
