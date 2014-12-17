@@ -20,7 +20,7 @@ In short, each student will get paid $5000 to work on an R package for 3 months 
 
 The first GSOC for which will use GitHub is 2015. Previously we used http://rwiki.sciviews.org but now it is down.
 - 2014 was on 
-[[the RWiki which no longer works][http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014]] and
+[[http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014][the RWiki which no longer works]] and
 [[was never backed up by the wayback machine][http://web.archive.org/web/*/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014]].
 - [[2013][http://web.archive.org/web/20130503051621/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2013]],
 - [[2012][http://web.archive.org/web/20130602045252/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2012]],
