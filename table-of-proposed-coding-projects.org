@@ -6,3 +6,6 @@ Project proposals are welcome, and should be added to the list below. However, e
 |--------------------+-------------+------------------+--------------+----------+---------|
 | Toby Dylan Hocking | [[Animint]] | Javascript       | need student |          |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
+|                    | [[Stochastic Average Gradient]]  | C | need mentor | | |
+|                    | [[Convex optimization modeling language]] |  | need mentor | | |
+| Toby Dylan Hocking                   | [[Test timings on Travis]] | shell | need student | | |
