@@ -1,0 +1,1 @@
+The old proposal (never got a student) http://web.archive.org/web/20120330000024/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2011:convex_optimization
