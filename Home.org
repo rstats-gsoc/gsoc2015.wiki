@@ -37,7 +37,7 @@ In short, each student will get paid $5000 to work on an R package for 3 months 
 ** Previous GSOC ideas and projects 
 
 2015 is the first GSOC for which will use GitHub to organize the R project participation in GSOC. Previously we used http://rwiki.sciviews.org but now it is down.
-- 2014 was on [[http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014][the RWiki which no longer works]] and [[http://web.archive.org/web/*/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014][was never backed up by the wayback machine]]. At least we still have the info on [[http://www.google-melange.com/gsoc/org2/google/gsoc2014/rproject][Google Melange]].
+- 2014 was on [[http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014][the RWiki which no longer works]] and [[http://web.archive.org/web/*/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2014][was never backed up by the wayback machine]], but [[https://github.com/rstats-gsoc/gsoc2015/tree/master/RWiki][we have backup copies in this GitHub repos]]. At least we still have the info on [[http://www.google-melange.com/gsoc/org2/google/gsoc2014/rproject][Google Melange]].
 - [[http://web.archive.org/web/20130503051621/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2013][2013 is on the wayback machine]],
 - [[http://web.archive.org/web/20130602045252/http://rwiki.sciviews.org/doku.php?id=developers:projects:gsoc2012][2012 is on the wayback machine]],
 - [[http://www.r-project.org/soc11/][2011 on CRAN]].
