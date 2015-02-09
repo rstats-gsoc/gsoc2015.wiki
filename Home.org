@@ -18,7 +18,7 @@ In short, each student will get paid $5000 to work on an R package for 3 months 
 
 | When           | Who              | What                                                      |
 |----------------+------------------+-----------------------------------------------------------|
-| 9 Feb 2015     | Admins           | Org applications begin.                                   |
+| 9 Feb 2015     | Admins           | [[file:Admin_Application.org][Org applications]] begin.                                   |
 | 20 Feb 2015    | Admins           | Org applications end.                                     |
 | 9 Mar 2015     | Mentors          | Please finish posting project ideas!                      |
 | 16 Mar 2015    | Students         | Project applications begin.                               |
