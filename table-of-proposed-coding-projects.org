@@ -1,4 +1,7 @@
-*Mentors*, please add your project proposal as a row in the table below, and [[COPY THIS Proposal Template]]. Each proposal will to need explain why this particular project is of use to the community, and it will have to show how it can be achieved in three months. At a minimum, a submission should also include a review of related packages that address the same or similar problems and discuss how these packages are not sufficient to the task.
+*Mentors*, please add your project proposal as a row in the table below, and [[COPY THIS Proposal Template]]. Each proposal will to need explain
+- why this particular project is of use to the community,
+- how it can be achieved in three months,
+- a review of related packages that address the same or similar problems, and a discussion how these packages are not sufficient to the task.
 
 *Students*, please read the project proposals in the table below and email the mentors with whom you are interested in working.
 
