@@ -1,12 +1,10 @@
-Welcome to the gsoc2015 wiki!
-
-This wiki page will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2015. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Questions should be posed to the google group gsoc-r@googlegroups.com! Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group.
+Welcome to the gsoc2015 wiki, which will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2015. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Questions should be posed to the google group gsoc-r@googlegroups.com! Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group.
 
 ** Overview of GSOC
 
 In short, each student will get paid $5000 to work on an R package for 3 months during the summer:
 
-- Mentors can add projects to this wiki page to give ideas to students.
+- Mentors can add [[table-of-coding-projects][projects]] to this wiki page to give ideas to students.
 - Students should look at the list of projects and see if any project interests them. If so, email the project mentors to express your interest, and describe any prior experience. Students with ideas for R projects not listed below are encouraged to post a query on the gsoc-r google group.
 - Students will submit project applications directly to Google. The home page is http://www.google-melange.com/gsoc/homepage/google/gsoc2013
 - Google will award a certain number of student slots to the R project.
