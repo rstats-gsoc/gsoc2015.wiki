@@ -66,7 +66,7 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: use Animint to visualize some data from your domain of
   expertise, and upload your visualization to the web using
-  =animint2gist=. Extra credit: write a [[https://github.com/tdhock/animint/wiki/Testing][test]] based on that data set.
+  =animint2gist=. 
 - Medium: translate one or several [[http://vis.supstat.com/categories.html#animation-ref][examples of the animation package]]
   into an Animint.
   - look at source code of one of the animation package functions
@@ -85,6 +85,7 @@ be selected.
     grad.desc() example the plot list should be something like
     list(contour=ggplot(), objective=ggplot(),
     time=list(variable="iteration", ms=2000)).
+- Medium-Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint visualizations.
 - Hard: fork the animint source code on github, then implement one of
   the improvements mentioned [[https://github.com/tdhock/animint/blob/master/NEWS][on the TODO list]], and send tdhock a pull
   request.
