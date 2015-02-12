@@ -2,9 +2,10 @@
 - how to contact the *two* mentors required for each student project,
 - why this particular project is of use to the community,
 - how it can be achieved in three months,
-- a review of related packages that address the same or similar problems, and a discussion how these packages are not sufficient to the task.
+- a review of related packages that address the same or similar problems, and a discussion how these packages are not sufficient to the task,
+- tests that students can do to demonstrate a minimum amount of interest and ability.
 
-*Students*, please read the project proposals in the table below and email the mentors with whom you are interested in working.
+*Students*, please read the project proposals in the table below, email the mentors with whom you are interested in working, and add links to your completed tests on the relevant wiki pages.
 
 | Mentors            | Proposal    | Non-R languages? | Status       | Students | Results |
 |--------------------+-------------+------------------+--------------+----------+---------|
