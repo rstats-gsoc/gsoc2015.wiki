@@ -35,4 +35,4 @@ After completing your tests, please post a link to your files below.
 
 * Easy: use `glmnet` to fit an L2-regularized logistic regression model. Use the `system.time` function to record how much time it takes for several data set sizes, and make a plot that shows how execution time depends on the data set size.
 * Medium: create a simple R package with one function and one documentation file, and upload it to your GitHub account.
-* Hard: [Write an R package which uses `.C` to interface C code](https://github.com/tdhock/when-c/blob/master/example-C-Call.org#exercise-for-the-reader).
+* Harder: [Write an R package which uses `.C` to interface C code](https://github.com/tdhock/when-c/blob/master/example-C-Call.org#exercise-for-the-reader).
