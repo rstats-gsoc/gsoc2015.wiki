@@ -22,7 +22,7 @@ may have introduced unwanted changes that resulted in slower code.
 The approach of [[https://github.com/tdhock/testthatQuantity][testthatQuantity]] is to run all test code on the user/developer's machine. Given an R package in a git repository, it uses =git checkout= to get lots of different versions of the package, and it runs the tests for each package version. 
 - Current code runs only the tests in 1 test file. Ideally we would like to quantify timings for all tests/testthat/test-*.R files.
 - Current code only does test timings. Ideally we would like to quantify memory/disk usage, and record if each test passes or fails.
-- Maybe have some integration with [[http://git-scm.com/docs/git-bisect][manual git bisect]]?
+- Maybe have some integration with [[http://git-scm.com/docs/git-bisect][manual git bisect]]? For example, we can begin by timing the test for the oldest and newest commits, plot those timings, and then label them as either good=fast or bad=slow. Then we can run git bisect and continue to run timings and make labels until we find the first commit that slowed down.
 
 Integration with [[https://github.com/craigcitro/r-travis][r-travis]]. We could test the code on Travis after every push to GitHub, and then have a web page with the plot be updated automatically when the Travis build finishes. But it may be a bit more complicated to get meaningful timings, since I guess each Travis build machine has a different hardware configuration (CPU speed). Some ideas about how to push files from Travis to GitHub:
 - [[http://sleepycoders.blogspot.ca/2013/03/sharing-travis-ci-generated-files.html]]
