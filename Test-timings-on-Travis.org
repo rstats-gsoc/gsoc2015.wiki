@@ -1,14 +1,41 @@
-Write a package that helps developers track how much execution time their code takes. The idea is to be able to easily produce a plot of execution time of a function in seconds, versus GitHub commit/date. Then the developer can easily see if any given commit has increased or decreased the execution time of his code.
+** Background/Related work
 
-Same for memory and disk space, for example animint::animint2dir which takes a list of ggplots and outputs a bunch of TSV files.
+Unit tests are implemented in R packages as files under the =tests/= subdirectory, using built-in functions such as =stopifnot= or helper packages such as [[testthat][https://github.com/hadley/testthat/]]. These unit tests can be used to ensure that package functions provided known inputs yield known outputs. Thus R package developers can use unit tests to avoid introducing bugs in their code.
 
-** Travis?
+However, there is currently no easy way to see if package developers are altering the speed of their code. Likewise, there is no easy way to see if the disk/memory usage of functions defined in a package is changing over time.
 
-We could test the code on Travis after every push to GitHub, and then have a web page with the plot be updated automatically when the Travis build finishes. But it may be a bit more complicated to get meaningful timings, since I guess each Travis build machine has a different hardware configuration (CPU speed). Some ideas about how to push files from Travis to GitHub:
+The idea of this project is to provide a package with functions that makes it easy for R package developers to track quantitative performance metrics of their code, over time.
 
-http://sleepycoders.blogspot.ca/2013/03/sharing-travis-ci-generated-files.html
-http://rmflight.github.io/posts/2014/11/travis_ci_gh_pages.html
+** Proof-of-concept code
 
-** Not travis?
+As a proof-of-concept I implemented the [[testthatQuantity][https://github.com/tdhock/testthatQuantity]] package which I used to time two tests from the Animint package:
 
-Instead of doing the timings on a travis build machine, we could just do it on the user's machine. Download lots of different versions of the package, and run the tests for each package version. Maybe have some integration with [[http://git-scm.com/docs/git-bisect][manual git bisect]]?
+[[https://raw.githubusercontent.com/tdhock/testthatQuantity/master/Animint-two-tests.png]]
+
+The plot above shows that in the most recent commit, the "tornado
+animation frames correct" test has gotten a little slower. Plots such
+as this could be used to alert Animint package developers that they
+may have introduced unwanted changes that resulted in slower code.
+
+** Project ideas
+
+The approach of [[testthatQuantity][https://github.com/tdhock/testthatQuantity]] is to run all test code on the user/developer's machine. Given an R package in a git repository, it uses =git checkout= to get lots of different versions of the package, and it runs the tests for each package version. 
+- Current code runs only the tests in 1 test file. Ideally we would like to quantify timings for all tests/testthat/test-*.R files.
+- Current code only does test timings. Ideally we would like to quantify memory/disk usage, and record if each test passes or fails.
+- Maybe have some integration with [[http://git-scm.com/docs/git-bisect][manual git bisect]]?
+
+Integration with [[r-travis][https://github.com/craigcitro/r-travis]]. We could test the code on Travis after every push to GitHub, and then have a web page with the plot be updated automatically when the Travis build finishes. But it may be a bit more complicated to get meaningful timings, since I guess each Travis build machine has a different hardware configuration (CPU speed). Some ideas about how to push files from Travis to GitHub:
+- [[http://sleepycoders.blogspot.ca/2013/03/sharing-travis-ci-generated-files.html]]
+- [[http://rmflight.github.io/posts/2014/11/travis_ci_gh_pages.html]]
+
+** Mentors
+
+Any interested students should get in touch with Toby Dylan Hocking <tdhock5@gmail.com> as soon as possible, so we can begin work on a more precise project proposal with specific goals and target completion dates. Anybody willing to be a co-mentor for this project should also get in touch!
+
+** Tests
+
+Students, please post links to your test results below. Doing more tests and more difficult tests makes you more likely to be selected for this project.
+
+- Easy: download [[testthatQuantity][https://github.com/tdhock/testthatQuantity]] and run the [[example code][https://github.com/tdhock/testthatQuantity/blob/master/R/testthatQuantity.R#L99-L126]] on one test file of a package of your choice.
+- Medium: edit the =test.file= function so that it records the pass/fail status of each test. Hint: look at =testthat::get_reporter()=.
+- Hard: begin work on one of the project ideas.
