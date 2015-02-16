@@ -57,7 +57,7 @@ Any other ideas for improving Animint are welcome as well!
 
 ** Mentors
 
-Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and
+Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com>, Carson Sievert <cpsievert1@gmail.com> and
 [[https://github.com/srvanderplas][Susan VanderPlas]] <srvanderplas@gmail.com> as soon as possible.
 
 ** Tests
