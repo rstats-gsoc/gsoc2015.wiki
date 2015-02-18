@@ -21,16 +21,18 @@ may have introduced unwanted changes that resulted in slower code.
 
 The approach of [[https://github.com/tdhock/testthatQuantity][testthatQuantity]] is to run all test code on the user/developer's machine. Given an R package in a git repository, it uses =git checkout= to get lots of different versions of the package, and it runs the tests for each package version. 
 - Current code runs only the tests in 1 test file. Ideally we would like to quantify timings for all tests/testthat/test-*.R files.
-- Current code only does test timings. Ideally we would like to quantify memory/disk usage, and record if each test passes or fails.
+- Current code only does test timings. Ideally we would like to quantify memory/disk usage (possibly using a [[http://adv-r.had.co.nz/Profiling.html][code profiler]], and record if each test passes or fails.
 - Maybe have some integration with [[http://git-scm.com/docs/git-bisect][manual git bisect]]? For example, we can begin by timing the test for the oldest and newest commits, plot those timings, and then label them as either good=fast or bad=slow. Then we can run git bisect and continue to run timings and make labels until we find the first commit that slowed down.
 
 Integration with [[https://github.com/craigcitro/r-travis][r-travis]]. We could test the code on Travis after every push to GitHub, and then have a web page with the plot be updated automatically when the Travis build finishes. But it may be a bit more complicated to get meaningful timings, since I guess each Travis build machine has a different hardware configuration (CPU speed). Some ideas about how to push files from Travis to GitHub:
 - [[http://sleepycoders.blogspot.ca/2013/03/sharing-travis-ci-generated-files.html]]
 - [[http://rmflight.github.io/posts/2014/11/travis_ci_gh_pages.html]]
 
+Build on top of [[https://github.com/hadley/testthat/issues/215][the new testthat reporter framework]].
+
 ** Mentors
 
-Any interested students should get in touch with Toby Dylan Hocking <tdhock5@gmail.com> as soon as possible, so we can begin work on a more precise project proposal with specific goals and target completion dates. Anybody willing to be a co-mentor for this project should also get in touch!
+Any interested students should get in touch with co-mentors Toby Dylan Hocking <tdhock5@gmail.com> and Hadley Wickham <h.wickham@gmail.com> as soon as possible, so we can begin work on a more precise project proposal with specific goals and target completion dates.
 
 ** Tests
 
