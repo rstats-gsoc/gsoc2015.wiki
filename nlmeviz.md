@@ -22,6 +22,7 @@
 **Test:** Make a scatter plot of these measurements in ggvis, which has basic categorical variable linking available. When the user selects a point from patient A, all observations from patient A will highlight.
 
 | Patient | Time | Conc |
+|---------|------|------|
 | A | 1 | 2.5 |
 | A | 2 | 3.2 |
 | A | 3 | 1.9 |
