@@ -12,9 +12,13 @@
 **Related work:** 
 
 **Potential tasks:** 
-  * Order nodes by time of appearance of line/variety, or by a given variable
-  * 
-  * 
+  * Order nodes/varieties by time of appearance, as well as by other given variables
+  * Incorporate Shiny to allow users to examine genealogy visualization tools in a more interactive way
+  * Test the package on multiple toy datasets
+    * Soybean parent-child relationships (Pedigrees of soybean cultivars released in the United States and Canada." Theodore Hyivitz, C.A. Newell, S.G. Carmer. College of Agriculture, University of Illinois at Urbana-Champaign. 1977)
+    * Barley parent-child relationships
+    * Mathematics Genealogy Project (http://genealogy.math.ndsu.nodak.edu/)
+  * Add more flexibility for data input types than the currently-required data frame format
 
 **Skills required:** 
 
