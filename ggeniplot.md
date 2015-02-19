@@ -1,4 +1,4 @@
-## Make on-the-fly visualizations of lineage from genealogy data
+## Make on-the-fly visualizations of genealogical data
 
 **Summary:** Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package named ggeniplot with new methods to render ancestors and descendants of a given line or variety.
 
@@ -17,6 +17,8 @@
   * 
 
 **Skills required:** 
+
+Knowledge of genealogical data structures, igraph, ggplot2, shiny
 
 **Test:** Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-request implementing a method for `tables::tabular`. Quick and dirty solution:
 
