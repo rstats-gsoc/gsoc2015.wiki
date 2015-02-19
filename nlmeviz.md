@@ -18,6 +18,6 @@
 
 **Test:** Make a scatter plot of these measurements in ggvis, which has basic categorical variable linking available. When the user selects a point from patient A, all observations from patient A will highlight
 
-**Mentor:** [Eun-Kyung Lee](https://github.com/EK-Lee) ([@](mailto:lee.eunk {at} gmail {dot} com)) [Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) 
+**Mentor:** [Eun-Kyung Lee](https://github.com/EK-Lee) ([@](mailto:lee.eunk {at} gmail {dot} com)), [Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) 
 
 **Disclaimer:** 
