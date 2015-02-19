@@ -6,6 +6,9 @@
 
 
 **Related work:** 
+  * [PKgraph](http://cran.r-project.org/web/packages/PKgraph/index.html)
+  * [asVPC](https://github.com/EK-Lee/asVPC)
+  * [HLMdiag](http://cran.r-project.org/web/packages/HLMdiag/index.html)
 
 **Potential tasks:** 
   * Take the shiny app shell from fit4NM-EDA, and re-do the plots using ggvis.
