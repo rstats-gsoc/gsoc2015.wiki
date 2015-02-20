@@ -1,8 +1,15 @@
 ## Make on-the-fly visualizations of genealogical data
 
-**Summary:** Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package named ggenealogy that provides new methods to visualize the ancestors and descendants of a given line or variety.
+**Summary:** Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called ggenealogy, which provides additional methods to visualize the ancestors and descendants of a given line or variety.
 
-**Description:** : Interactively draw genealogy trees from database of known lineage. Select number of ancestors and descendants to show. Show shortest path between two lines, and superimpose over full lineage. Organize nodes horizontally by time of emergence, and vertically by a given additional variable.
+**Description:** : 
+
+  * Interactively draw genealogy trees from database of known lineage.
+  * Select generation number of ancestors and descendants to show.
+  * Show shortest path between two varieties, and superimpose over full lineage structure.
+  * Organize nodes horizontally by time of emergence, and vertically by a given additional variable.
+  * Obtain graph theory measures of the full lineage structure.
+  * Produce color matrix plots of variables between a subset of varieties.
 
 ```r
 > library(devtools)
