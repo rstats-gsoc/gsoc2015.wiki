@@ -4,12 +4,13 @@
 
 **Description:** : 
 
-  * Interactively draw genealogy trees from database of known lineage.
-  * Select generation number of ancestors and descendants to show.
-  * Show shortest path between two varieties, and superimpose over full lineage structure.
+  * Draw interactive genealogy trees from database of known lineage.
+  * Select generation number of ancestors and descendants to show around a given variety.
+  * Show shortest path between two given varieties, and superimpose over full lineage structure.
   * Organize nodes horizontally by time of emergence, and vertically by a given additional variable.
   * Obtain graph theory measures of the full lineage structure.
   * Produce color matrix plots of variables between a subset of varieties.
+  * Ensure plotting tools can be used for both exploratory data analysis and publication purposes.
 
 ```r
 > library(devtools)
