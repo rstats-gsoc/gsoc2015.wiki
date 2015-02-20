@@ -38,7 +38,7 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
 
 **Skills required:** 
 
-Knowledge of genealogical data structures, [igraph](http://cran.r-project.org/web/packages/igraph/index.html), [ggplot2](http://cran.r-project.org/web/packages/ggplot2/index.html), [shiny](http://cran.r-project.org/web/packages/shiny/index.html), [devtools](http://cran.r-project.org/web/packages/devtools/index.html)
+Knowledge of genealogical data structures, [igraph](http://cran.r-project.org/web/packages/igraph/index.html), [ggplot2](http://cran.r-project.org/web/packages/ggplot2/index.html), [shiny](http://cran.r-project.org/web/packages/shiny/index.html), and [devtools](http://cran.r-project.org/web/packages/devtools/index.html).
 
 **Test:**
 
