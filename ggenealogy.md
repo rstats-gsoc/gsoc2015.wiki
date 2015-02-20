@@ -2,9 +2,9 @@
 
 **Summary:**
 
-Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called ggenealogy, which provides additional methods to visualize the ancestors and descendants of a given line or variety.
+Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called **ggenealogy**, which provides additional methods to visualize the ancestors and descendants of a given line or variety.
 
-**Description:** : 
+**Description:** 
 
   * Draw interactive genealogy trees from database of known lineage.
   * Select generation number of ancestors and descendants to show around a given variety.
@@ -52,6 +52,6 @@ Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-
 
 [Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) and [Susan Vanderplas](https://github.com/srvanderplas) ([@](mailto:srvanderplas {at} gmail {dot} com)) as backup mentor
 
-**Disclaimer:** 
+**Reference:** 
 
-None.
+  * A [student paper competition](http://stat-computing.org/awards/student/) piece written about [phyViz](https://github.com/lrutter/PhyVizPaper/blob/master/phyViz.pdf)
