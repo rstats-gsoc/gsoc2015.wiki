@@ -15,7 +15,9 @@
   * Scatterplots, side-by-side boxplots, histograms of covariates displayed
   * Multiple plots displayed on the page should be linked so that a user selecting an element in one plot, will trigger appropriate highlighting in the other plots. 
 
-**Question from TD Hocking 2015-02-19.** You could accomplish this interactive visualization easily using [animint](https://github.com/tdhock/animint) (probably in much less time than the 3 months of a GSOC project). And in fact Carson Sievert implemented [Animint+Shiny integration](https://cpsievert.shinyapps.io/animintRmarkdown/) in GSOC2014. Can you please provide some justification for why this project merits a 3-month GSOC project?
+**Question from TD Hocking 2015-02-19.** 
+  * You could accomplish this interactive visualization easily using [animint](https://github.com/tdhock/animint) (probably in much less time than the 3 months of a GSOC project). And in fact Carson Sievert implemented [Animint+Shiny integration](https://cpsievert.shinyapps.io/animintRmarkdown/) in GSOC2014. Can you please provide some justification for why this project merits a 3-month GSOC project?
+  * Answer from Di Cook: Providing an interface for diagnosing nonlinear mixed effect models is substantial, and very generally useful for various purposes. We are particularly interested in pharmacokinetic data modeling, and have access to lots of this types of data for testing, and colleagues who would be willing to test it, and need an interface. Some early work using ggobi can be viewed at [this page](https://vimeo.com/107992961). You are right, though, it may be worth considering using animint for the interactive graphics. We need to be able to do linking between plots using a third variable, a categorical variable. I would be happy revising the project for the student to explore the use of animint and ggvis for the interactive graphics.
 
 **Skills required:** 
   * Knowledge of shiny, ggvis, basic statistical plots
