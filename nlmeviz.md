@@ -20,7 +20,7 @@
   * Answer from Di Cook: Providing an interface for diagnosing nonlinear mixed effect models is substantial, and very generally useful for various purposes. We are particularly interested in pharmacokinetic data modeling, and have access to lots of this types of data for testing, and colleagues who would be willing to test it, and need an interface. Some early work using ggobi can be viewed at [this page](https://vimeo.com/107992961). You are right, though, it may be worth considering using animint for the interactive graphics. We need to be able to do linking between plots using a third variable, a categorical variable. I would be happy revising the project for the student to explore the use of animint and ggvis for the interactive graphics.
 
 **Skills required:** 
-  * Knowledge of shiny, ggvis, basic statistical plots
+  * Knowledge of shiny, ggvis, animint, basic statistical plots
 
 **Test:** Make a scatter plot of these measurements in ggvis, which has basic categorical variable linking available. When the user selects a point from patient A, all observations from patient A will highlight.
 
