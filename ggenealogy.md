@@ -2,7 +2,11 @@
 
 **Summary:**
 
-Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called **ggenealogy**, which provides additional methods to visualize the ancestors and descendants of a given line or variety.
+Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called **ggenealogy**.
+
+Genealogists wish to study the parent-child relationship between groups of organisms. Visual representations of genealogical relationships allow scientists to more effectively understand the historical changes that caused novel and desirable traits to arise in lineages. For example, in crops, desirable modifications could include an increase in protein yield or an increase in disease resistance. However, there are also times when lineages of detrimental traits can be viewed, such as to determine the origin of hazardous traits in rapidly-evolving viruses.
+
+While there are visual methods available for genealogical data structures, there is a need for additional development of tools that are more customized to particular needs that arise when scientists want to make informed decisions while visualizing their data.
 
 **Description:** 
 
