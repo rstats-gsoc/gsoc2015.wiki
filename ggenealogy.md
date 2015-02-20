@@ -34,7 +34,7 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
   * Enhance the flexibility of potential data input types
     * Currently-required input format is a data frame of parent-child relationships
     * Possible input types include Purdy Notation System
-  * Test and adapt that plotting tools so that they can be used for both exploratory data analysis and publication purposes.
+  * Test and adapt the plotting tools so that they can be used for both exploratory data analysis and publication purposes.
 
 **Skills required:** 
 
