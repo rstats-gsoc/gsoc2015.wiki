@@ -54,4 +54,4 @@ Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-
 
 **Reference:** 
 
-  * A [student paper competition](http://stat-computing.org/awards/student/) piece written about [phyViz](https://github.com/lrutter/PhyVizPaper/blob/master/phyViz.pdf)
+  * A [student paper competition](http://stat-computing.org/awards/student/) piece written about the [phyViz package](https://github.com/lrutter/PhyVizPaper/blob/master/phyViz.pdf)
