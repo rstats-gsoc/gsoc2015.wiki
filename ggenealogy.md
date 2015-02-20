@@ -42,11 +42,7 @@ Knowledge of genealogical data structures, [igraph](http://cran.r-project.org/we
 
 **Test:**
 
-Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-request implementing a method for `tables::tabular`. Quick and dirty solution:
-
-```r
-> 
-```
+Write R code that reads in this data, and can calculate the number of steps, could be forward to descendants or backwards to ancestors, to get from one line/variety to another. Test it out by reporting the number of steps between Clark and Calland.
 
 **Mentor:**
 
