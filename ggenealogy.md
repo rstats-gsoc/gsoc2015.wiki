@@ -42,7 +42,7 @@ Knowledge of genealogical data structures, [igraph](http://cran.r-project.org/we
 
 **Test:**
 
-Write R code that reads in this data, and can calculate the number of steps, could be forward to descendants or backwards to ancestors, to get from one line/variety to another. Test it out by reporting the number of steps between Clark and Calland.
+Install the phyViz package. Test it out by reporting the number of steps between the soybean lines Clark and Calland.
 
 **Mentor:**
 
