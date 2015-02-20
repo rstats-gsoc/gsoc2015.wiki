@@ -21,6 +21,10 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
 
 **Related work:** 
 
+  * [pedigree](http://cran.r-project.org/web/packages/pedigree/index.html)
+  * pedigreemm
+  * kinship2
+
 **Potential tasks:** 
 
   * Incorporate Shiny to allow users to examine genealogy visualization tools in a more interactive way
