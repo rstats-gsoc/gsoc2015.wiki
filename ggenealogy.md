@@ -9,10 +9,8 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
   * Draw interactive genealogy trees from database of known lineage.
   * Select generation number of ancestors and descendants to show around a given variety.
   * Show shortest path between two given varieties, and superimpose over full lineage structure.
-  * Organize nodes horizontally by time of emergence, and vertically by a given additional variable.
   * Obtain graph theory measures of the full lineage structure.
   * Produce color matrix plots of variables between a subset of varieties.
-  * Ensure plotting tools can be used for both exploratory data analysis and publication purposes.
 
 ```r
 > library(devtools)
@@ -28,6 +26,7 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
 **Potential tasks:** 
 
   * Incorporate Shiny to allow users to examine genealogy visualization tools in a more interactive way
+  * Organize nodes horizontally by time of emergence, and vertically by a given additional variable.
   * Test the package on multiple toy datasets
     * Soybean parent-child relationships
     * Barley parent-child relationships
@@ -35,6 +34,7 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
   * Enhance the flexibility of potential data input types
     * Currently-required input format is a data frame of parent-child relationships
     * Possible input types include Purdy Notation System
+  * Test and adapt that plotting tools so that they can be used for both exploratory data analysis and publication purposes.
 
 **Skills required:** 
 
