@@ -22,8 +22,8 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
 **Related work:** 
 
   * [pedigree](http://cran.r-project.org/web/packages/pedigree/index.html)
-  * pedigreemm
-  * kinship2
+  * [pedigreemm](http://cran.r-project.org/web/packages/pedigreemm/index.html)
+  * [kinship2](http://cran.r-project.org/web/packages/kinship2/index.html)
 
 **Potential tasks:** 
 
@@ -38,7 +38,7 @@ Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new packag
 
 **Skills required:** 
 
-Knowledge of genealogical data structures, igraph, ggplot2, shiny, devtools
+Knowledge of genealogical data structures, [igraph](http://cran.r-project.org/web/packages/igraph/index.html), [ggplot2](http://cran.r-project.org/web/packages/ggplot2/index.html), [shiny](http://cran.r-project.org/web/packages/shiny/index.html), [devtools](http://cran.r-project.org/web/packages/devtools/index.html)
 
 **Test:**
 
@@ -48,6 +48,8 @@ Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-
 > 
 ```
 
-**Mentor:** [Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) and [Susan Vanderplas](https://github.com/srvanderplas) ([@](mailto:srvanderplas {at} gmail {dot} com)) as backup mentor
+**Mentor:**
+
+[Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) and [Susan Vanderplas](https://github.com/srvanderplas) ([@](mailto:srvanderplas {at} gmail {dot} com)) as backup mentor
 
 **Disclaimer:** 
