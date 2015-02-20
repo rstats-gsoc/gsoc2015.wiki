@@ -14,7 +14,7 @@
 | Di Cook, S VanderPlas | [[ggenealogy]] | | need student | | |
 | C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | need student |          |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
-| John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | need student | | |
+| John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | need student | Xin Zhou | |
 |                    | [[Convex optimization modeling language]] |  | need refined proposal, 2 mentors, student | | |
 | TD Hocking, H Wickham                   | [[Test timings on Travis]] | shell | need student | | |
 | Bernd Bischl       | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][mlr - Machine Learning in R]] | no, C if you want to make stuff speedier, but not really needed | need co-mentor, need student, proposal not 100% done  | | |
