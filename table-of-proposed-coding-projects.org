@@ -11,7 +11,7 @@
 |--------------------+-------------+------------------+--------------+----------+---------|
 | NAME1, NAME2       | [[COPY THIS Proposal Template]] |  |||
 | Eun-kyung Lee, Di Cook | [[nlmeviz]] | | need student |||
-| Di Cook, S VanderPlas | [[ggeniplot]] | | need student | | |
+| Di Cook, S VanderPlas | [[ggenealogy]] | | need student | | |
 | C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | need student |          |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
 | John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | need student | | |
