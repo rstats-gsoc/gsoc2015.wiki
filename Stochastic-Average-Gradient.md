@@ -37,6 +37,7 @@ After completing your tests, please post a link to your files below.
 * Harder: [Write an R package which uses `.C` to interface C code](https://github.com/tdhock/when-c/blob/master/example-C-Call.org#exercise-for-the-reader).
 
 ## A solution of tests
+
 [RGallery package](https://github.com/xinchoubiology/RGallery) by Eric Xin Zhou is provided as a solution 
 for these 3 test questions.
 
