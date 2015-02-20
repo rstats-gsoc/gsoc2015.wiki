@@ -1,4 +1,4 @@
-## Make on-the-fly visualizations of genealogical data
+## Generate on-the-fly visualizations of genealogical data
 
 **Summary:**
 
@@ -53,3 +53,5 @@ Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-
 [Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) and [Susan Vanderplas](https://github.com/srvanderplas) ([@](mailto:srvanderplas {at} gmail {dot} com)) as backup mentor
 
 **Disclaimer:** 
+
+None.
