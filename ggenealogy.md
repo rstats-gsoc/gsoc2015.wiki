@@ -1,6 +1,8 @@
 ## Make on-the-fly visualizations of genealogical data
 
-**Summary:** Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called ggenealogy, which provides additional methods to visualize the ancestors and descendants of a given line or variety.
+**Summary:**
+
+Re-factor the [phyViz package](http://dicook.github.io/phyViz) into a new package called ggenealogy, which provides additional methods to visualize the ancestors and descendants of a given line or variety.
 
 **Description:** : 
 
@@ -20,19 +22,23 @@
 **Related work:** 
 
 **Potential tasks:** 
-  * Order nodes/varieties by time of appearance, as well as by other given variables
+
   * Incorporate Shiny to allow users to examine genealogy visualization tools in a more interactive way
   * Test the package on multiple toy datasets
-    * Soybean parent-child relationships (Pedigrees of soybean cultivars released in the United States and Canada." Theodore Hyivitz, C.A. Newell, S.G. Carmer. College of Agriculture, University of Illinois at Urbana-Champaign. 1977)
+    * Soybean parent-child relationships
     * Barley parent-child relationships
     * Mathematics Genealogy Project (http://genealogy.math.ndsu.nodak.edu/)
-  * Add more flexibility for data input types than the currently-required data frame format
+  * Enhance the flexibility of potential data input types
+    * Currently-required input format is a data frame of parent-child relationships
+    * Possible input types include Purdy Notation System
 
 **Skills required:** 
 
-Knowledge of genealogical data structures, igraph, ggplot2, shiny
+Knowledge of genealogical data structures, igraph, ggplot2, shiny, devtools
 
-**Test:** Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-request implementing a method for `tables::tabular`. Quick and dirty solution:
+**Test:**
+
+Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-request implementing a method for `tables::tabular`. Quick and dirty solution:
 
 ```r
 > 
