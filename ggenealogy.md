@@ -50,7 +50,7 @@ Install the phyViz package. Test it out by reporting the number of steps between
 
 **Mentor:**
 
-[Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)) and [Susan Vanderplas](https://github.com/srvanderplas) ([@](mailto:srvanderplas {at} gmail {dot} com)) as backup mentor
+[Di Cook](https://github.com/dicook) ([@](mailto:visnut {at} gmail {dot} com)), [Michelle Graham](mailto:magraham {at} iastate {dot} edu) and [Susan Vanderplas](https://github.com/srvanderplas) ([@](mailto:srvanderplas {at} gmail {dot} com)) as backup mentor
 
 **Reference:** 
 
