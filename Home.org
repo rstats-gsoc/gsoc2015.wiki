@@ -20,7 +20,8 @@ In short, each student will get paid $5000 to work on an R package for 3 months 
 | 20 Feb 2015    | Admins           | Org applications end.                                     |
 | 9 Mar 2015     | Mentors          | Please finish posting project ideas!                      |
 | 16 Mar 2015    | Students         | Project applications begin.                               |
-| 27 Mar 2015    | Students         | Project applications end.                                 |
+| 20 Mar 2015    | Students         | Soft deadline for students to submit project tests to mentors.    |
+| 27 Mar 2015    | Students         | Hard deadline for students to submit applications to Google.      |
 | 13 Apr 2015    | Admins           | Deadline for requesting student project slots in melange. |
 | 24 Apr 2015    | Admins           | 19:00 UTC IRC #gsoc deduplication meeting.                |
 | 25 Apr 2015    | Students         | Begin coding.                                             |
