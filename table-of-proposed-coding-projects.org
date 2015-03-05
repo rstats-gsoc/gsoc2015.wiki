@@ -16,7 +16,7 @@
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
 | John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | need student | Xin Zhou(potential student) | |
 |                    | [[Convex optimization modeling language]] |  | need refined proposal, 2 mentors, student | | |
-| TD Hocking, H Wickham                   | [[Test timings on Travis]] | shell | need student | | |
+| TD Hocking, H Wickham                   | [[Test timings on Travis]] | git | need student | | |
 | Bernd Bischl (general), Lars Kotthoff + Julia Schiffner (Visualization), Michel Lang (Hyperparameterss / Tuning), Aydin Demircioglu (Ensembles)   | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][mlr - Machine Learning in R]] We list 3 project proposals there| no | Mentor: Each project has 2 or 3 mentors. Students: We have ca 12 applications, we are currently selecing. Proposals: Nearly done, fine tuning a bit.  | | |
 | M Corvellac, C Parmer       | [[ggplotly]] |  | need student  | | |
 |Dirk Eddelbuettel, Ryan Curtin| [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]] | C++ | need student | Yixuan Qiu (potential student) ||
