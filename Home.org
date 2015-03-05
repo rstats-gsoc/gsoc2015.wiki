@@ -1,4 +1,4 @@
-Welcome to the gsoc2015 wiki, which will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2015. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]]. Please read the [[R-GSOC-FAQ]] and the [[Google FAQ]] before posting questions to the google group!
+Welcome to the gsoc2015 wiki, which will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2015. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]]. Please read the [[R-GSOC-FAQ]] and the [[http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page][Google FAQ]] before posting questions to the google group!
 
 ** Overview of GSOC
 
