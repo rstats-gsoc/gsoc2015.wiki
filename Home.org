@@ -25,7 +25,7 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 | 13 Apr 2015    | Admins           | Deadline for requesting student project slots in melange. |
 | 24 Apr 2015    | Admins           | 19:00 UTC IRC #gsoc deduplication meeting.                |
 | 25 Apr 2015    | Students         | Begin coding, first payment $500.                     |
-| 26 June 2015   | Students/Mentors | Mid-term evals begin.                                     |
+| 26 June 2015   | Students/Mentors | Mid-term evals begin. Students need to post a link to code in "Results" column of the [[table of proposed coding projects][projects table]]. |
 | 3 July 2015    | Students/Mentors | Mid-term evals end, second student payment $2250.         |
 | 17 Aug 2015    | Students         | Soft pencils down.                                        |
 | 22 Aug 2015    | Students         | Hard pencils down, final evals begin.                 |
