@@ -15,7 +15,6 @@ While there are visual methods available for genealogical data structures, there
   * Show shortest path between two given varieties, and superimpose over full lineage structure.
   * Obtain graph theory measures of the full lineage structure.
   * Produce color matrix plots of variables between a subset of varieties.
-  * Integrate graphing functions with ggplot2 and ggbio packages
 
 ```r
 > library(devtools)
@@ -40,6 +39,7 @@ While there are visual methods available for genealogical data structures, there
     * Currently-required input format is a data frame of parent-child relationships
     * Possible input types include Purdy Notation System
   * Test and adapt the plotting tools so that they can be used for both exploratory data analysis and publication purposes.
+  * Integrate ggenealogy functions with ggplot2 and ggbio packages
 
 **Skills required:** 
 
