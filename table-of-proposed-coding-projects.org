@@ -5,7 +5,7 @@
 - a review of related packages that address the same or similar problems, and a discussion how these packages are not sufficient to the task,
 - tests that students can do to demonstrate a minimum amount of interest and ability.
 
-*Students*, please read the project proposals in the table below, email the mentors with whom you are interested in working, and add links to your completed tests on the relevant wiki pages.
+*Students*, please read the project proposals in the table below, email the mentors with whom you are interested in working, and add links to your completed tests on the relevant wiki pages. Before the end of the GSOC mid-term evaluation, you need to post a link to your current code in the Results column.
 
 | Mentors            | Proposal    | Non-R languages? | Status       | Students | Results |
 |--------------------+-------------+------------------+--------------+----------+---------|
