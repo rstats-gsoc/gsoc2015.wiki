@@ -12,7 +12,7 @@
 | Mentors            | Proposal    | Non-R languages? | Status       | Students | Results |
 |--------------------+-------------+------------------+--------------+----------+---------|
 | NAME1, NAME2       | [[COPY THIS Proposal Template]] |  ||||
-| Eun-kyung Lee, Di Cook | [[nlmeviz]] | | need student |||
+| Eun-kyung Lee, Di Cook | [[nlmeviz]] | | possible student | Nafiz Hamid (potential student) ||
 | Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | possible student | Lindsay Rutter (potential student) | |
 | C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | need student |          |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
