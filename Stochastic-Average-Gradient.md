@@ -1,6 +1,6 @@
 ## Background
 
-Mark Schmidt proposed the [Stochastic Average Gradient (SAG)](http://www.cs.ubc.ca/~schmidtm/Software/SAG.html) algorithm as a fast solver for smooth convex optimization problems on finite data sets. His C/MATLAB code implements SAG for L2-regularized [logistic regression](http://en.wikipedia.org/wiki/Logistic_regression). L2-regularized logistic regression is a convex optimization problem that is explained in detail in Chapter 4 of [Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/).
+Mark Schmidt proposed the [Stochastic Average Gradient (SAG)](http://www.cs.ubc.ca/~schmidtm/Software/SAG.html) algorithm as a fast solver for smooth convex optimization problems on finite data sets. His C/MATLAB code implements SAG for L2-regularized [logistic regression](http://en.wikipedia.org/wiki/Logistic_regression). L2-regularized logistic regression is a convex optimization problem that is explained in detail in Chapter 4 of [Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/). Training a conditional random field is also a convex optimization problem that is explained in detail in Chapter 5 of [An Introduction to Conditional Random Fields](http://homepages.inf.ed.ac.uk/csutton/publications/crftut-fnt.pdf).
 
 ## Related work 
 
@@ -19,6 +19,9 @@ Fork [[https://github.com/tdhock/SAG]] and write the SAG R package:
 * Tests that make sure the R package
   * gets the right answer (gradient with norm close to zero).
   * gets the same answer as glmnet/optimx.
+* Write a SAG_CRF.update function for conditional random field training
+  * show how these solvers can be used in CRF training,
+  * compare with the result of CRF::crf.update
 
 ## Skills required
 
@@ -40,4 +43,3 @@ After completing your tests, please post a link to your files below.
 
 [RGallery package](https://github.com/xinchoubiology/RGallery) by Eric Xin Zhou is provided as a solution 
 for these 3 test questions.
-
