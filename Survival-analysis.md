@@ -12,7 +12,7 @@ The output of the package should be similar to the common style of other R packa
 
 **Related work:** The R packages `survival` and `frailtypack` fits several classical frailty models using a penalized partial likelihood approach. These packages are only limited to gamma, log-normal and t frailty distributions. Moreover, the asymptotic properties of their estimators are not yet fully established. In contrast, our estimation approach is applicable for any frailty distribution with finite moment that would be more general than either existing package provides.  Additionally, we showed that our estimators are consistent and asymptotically normal, and have a direct consistent covariance estimator.  
 
-**The successful project would include (Potential tasks):** 
+**The successful project would include:** 
   * Development of an R package that contains computationally efficient algorithm for estimating the parameters of the frailty models and their standard errors, under the frailty distributions listed above.
   * Creation of a Journal of Statistical Software article, which enables practitioners to understand and use the procedure for analyzing clustered-survival data.    
 
