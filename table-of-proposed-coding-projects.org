@@ -23,3 +23,4 @@
 | M Corvellac, C Parmer       | [[ggplotly]] |  | need student  | | |
 |Dirk Eddelbuettel, Ryan Curtin| [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]] | C++ | need student | Yixuan Qiu (potential student) ||
 | Spedicato, Giorgio A, MENTOR2                   | [[markovchain]] | C++, Rcpp,git | need student, need academic mentor | | |
+| M Gorfine, L Hsu | [[Survival analysis package]] | | need student | | | 
