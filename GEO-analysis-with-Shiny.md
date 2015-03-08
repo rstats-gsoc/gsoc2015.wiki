@@ -15,6 +15,6 @@
 
 **Skills required:** literate programming experiences, so decent R experience is needed. Knowledge of Shiny and/or gene expression data is not required, but is recommended.
  
-**Test:** Using the GEOquery library and the ''getGEO'' function, download the series GSE13 from within R and extract the expression data and the phenotypic data. 
+**Test:** Using the GEOquery library and the *getGEO* function, download the series 'GSE13' from within R and extract the expression data and the phenotypic data using the appropriate GEOquery functions. 
 
 **Mentor:** [Garrett Dancik](http://www.bioinformatics.easternct.edu) ([@](mailto:dancikg {at} easternct {dot} edu)) and [Yuanbin Ru] ([@](mailto:ruyuanbin {at} gmail {dot} com))
