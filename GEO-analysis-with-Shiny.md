@@ -9,33 +9,12 @@
 **Potential tasks (to be implemented within a web interface using Shiny):** 
   * Download a GEO series selected by the user, extract gene expression and phenotypic information
   * Pull out the gene expression values for a desired gene
-  * refactor `pandoc.table` to handle the variety of R objects (named vectors, tables, 2D tables, 3D crosstables and `ftable` objects) by transforming those to a standard format first instead of the currently active continuous checks and workarounds
-  * refactor `Pandoc.brew` (forked from `brew`)
-  * improve error handling and logging facilities
+  * Assign individuals to two (or more) groups to determine whether the gene is differentially expressed
+  * Visualize expression using boxplots
+  * Implement additional statistical analyses
 
-**Skills required:** literate programming experiences, so decent markdown and R experience is needed. In more details:
-  * [Pandoc's markdown](http://johnmacfarlane.net/pandoc/README.html) syntax and the `pandoc` command line,
-  * previous experience with [brew](http://cran.r-project.org/web/packages/brew/index.html) or [pander](http://rapporter.github.com/pander/) packages,
-  * at least a basic [git](http://git-scm.com/documentation) knowledge (e.g. branching) and experience with [GitHub](http://learn.github.com/p/intro.html).
-
+**Skills required:** literate programming experiences, so decent R experience is needed. Knowledge of Shiny and/or gene expression data is not required, but is recommended.
+ 
 **Test:** Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-request implementing a method for `tables::tabular`. Quick and dirty solution:
 
-```r
-> library(tables)
-> pander(as.matrix(tabular(as.factor(am) ~ (mpg+hp+qsec) * (mean+median), data = mtcars)))
-
-------------- ----- ------ ----- ------ ----- ------
-               mpg          hp          qsec        
-
-as.factor(am) mean  median mean  median mean  median
-
-      0       17.15  17.3  160.3  175   18.18 17.82 
-
-      1       24.39  22.8  126.8  109   17.36 17.02 
-------------- ----- ------ ----- ------ ----- ------
-```
-Please note that `pander.tabular` should work with any number of variables with even complex table layouts.
-
-**Mentor:** [Gergely Daróczi](https://github.com/daroczig) ([@](mailto:daroczig {at} rapporter {dot} net)) and [László Szakács](http://www.planimeter.hu/about-2) ([@](mailto:cocinerox {at} gmail {dot} com)) as backup mentor
-
-**Disclaimer:** this proposal was partially covered in [2013](https://github.com/rstats-gsoc/gsoc2015/blob/master/RWiki/gsoc2013/rapport.txt) and [2014](https://github.com/rstats-gsoc/gsoc2015/blob/master/RWiki/gsoc2014/pander.txt). Looking forward to work with such talented student again this year.
+**Mentor:** [Garrett Dancik](http://www.bioinformatics.easternct.edu) ([@](mailto:dancikg {at} easternct {dot} edu)) and [Yuanbin Ru] ([@](mailto:ruyuanbin {at} gmail {dot} com))
