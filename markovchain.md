@@ -11,7 +11,7 @@
   * Improve the plotting and exporting facilities.
   * Improve the algoritms to perform the "probabilistic analysis": classifying states, the nature of the DTMC first hitting time distribution. Some non exaustive references can be found in [Takis](http://www2.math.uu.se/~takis/L/McRw/mcrw.pdf)
   * Improve the estimation process (confidence interval of parameters using LogLikelihood, implementing parameter estimation by Expectation Maximization ).
-* Add some other inferential functionalities (e.g. testing if an empirical process come from a stated DTMC process, verifying if a statistical process comes from a first order DTMC)
+  * Add some other inferential functionalities (e.g. testing if an empirical process come from a stated DTMC process, verifying if a statistical process comes from a first order DTMC)
   * Provide support for two or higher order DTMC.
 
 
