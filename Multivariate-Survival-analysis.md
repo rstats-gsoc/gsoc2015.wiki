@@ -40,5 +40,5 @@ Malka Gorfine, ([@](mailto:gorfinem {at} post {dot} tau {dot} ac {dot} il)).
 Li Hsu, ([@](mailto:lih {at} fredhutch {dot} org)).
 
 **References:**  
-Gorfine, M., Zucker, D. M. and Hsu, L. Prospective survival analysis with a general semiparametric shared frailty model - a pseudo full likelihood approach. Biometrika, 93: 735--741, 2006.[journal](http://biomet.oxfordjournals.org/content/93/3/735.short)  
+Gorfine, M., Zucker, D. M. and Hsu, L. Prospective survival analysis with a general semiparametric shared frailty model - a pseudo full likelihood approach. Biometrika, 93: 735--741, 2006. [journal](http://biomet.oxfordjournals.org/content/93/3/735.short)  
 Zucker, D. M., Gorfine, M. and Hsu, L. Pseudo full likelihood estimation for prospective survival analysis with a general semiparametric shared frailty model: asymptotic theory. Journal of Statistical Planning and Inference, 138: 1998--2016, 2008. [journal](http://www.sciencedirect.com/science/article/pii/S0378375807003606)
