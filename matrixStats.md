@@ -2,7 +2,7 @@
 
 Below is a project proposal for the [R Project's participation in the
 Google Summer of Code 2015](https://github.com/rstats-gsoc/gsoc2015).
-The application **deadline for students is on [March 27, 2015](https://github.com/rstats-gsoc/gsoc2015/wiki)**.
+The application **deadline for students is on [March 27, 2015](https://github.com/rstats-gsoc/gsoc2015/wiki)**, but please also note that there is "soft" deadline submit project tests on March 20.
 
 
 ## Background and related work
