@@ -11,7 +11,7 @@
   * Determine syntax for expressing AD requests from R
   * Add keyword processing template(s) to the NIMBLE compiler for AD calls
   * Add type inference and C++ code generation to the NIMBLE compiler for AD types and C++ syntax.
-  * Write a suite of unit test cases for NIMBLE's pre-release testing.
+  * Write unit tests of new functionality.
   * Write documentation
 
 **Skills required / desired:** R, C++, and compiler concepts.  In more details:
