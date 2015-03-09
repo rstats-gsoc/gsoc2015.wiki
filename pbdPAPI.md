@@ -18,8 +18,8 @@ None of these packages solves the problems we outlined above, but they each offe
 
 **Potential tasks:**
   * Enhancing existing plotting tools.
-  * Developing additional visualizations, particularly for 
-  * Developing a shiny interface
+  * Creating "benchmarker" utilities (like microbenchmark or rbenchmark, but for performance counters).
+  * Developing a shiny interface.
   * Improve the interoperability with the PAPI interface and the IPCM interface.
 
 **Skills required:** 
@@ -27,6 +27,6 @@ None of these packages solves the problems we outlined above, but they each offe
   * [ggplot2](http://cran.r-project.org/web/packages/ggplot2/index.html)
   * [shiny](http://cran.r-project.org/web/packages/shiny/index.html)
 
-**Test:** Produce a simple shiny app that allows for a basic visual inspection of the iris dataset using ggplot2.  Post your solution (you don't need anything more sophisticated than a server.r and ui.r) on GitHub.
+**Test:** Produce a simple shiny app that allows for a basic visual inspection of the iris dataset using ggplot2.  Post your solution (you don't need anything more sophisticated than a server.r and ui.r) on GitHub.  For example, you might display 2 variables (user's choice) and color them by group.
 
 **Mentor:** [Drew Schmidt](https://github.com/wrathematics) ([@](mailto:wrathematics {at} gmail {dot} com)) and [Christian Heckendorf](https://github.com/heckendorfc) ([@](mailto:heckendorfc {at} gmail {dot} com))
