@@ -21,17 +21,17 @@ Unfortunately the classical outlier model is not adequate for dealing with idios
 
 This project will result in an R covariance matrix estimators package that implements most if not all of the methods listed above, with the following guidelines:
 
-  1. The package will build upon work done on such a package by Ross Bennett as of  June 15, 2014.
+1. The package will build upon work done on such a package by Ross Bennett as of  June 15, 2014.
 
-  2. The package will leverage existing packages such as robust, robustbase, rrcov and monomvn, and the ideas in Todorov and Filzmozer (2009) as appropriate.
+2. The package will leverage existing packages such as robust, robustbase, rrcov and monomvn, and the ideas in Todorov and Filzmozer (2009) as appropriate.
 
-  3. The package will incorporate interoperability in the sense for example that an unequal histories normal distribution MLE method, will seamlessly accept a robust covariance matrix in place of a classical covariance matrix as a user option.
+3. The package will incorporate interoperability in the sense for example that an unequal histories normal distribution MLE method, will seamlessly accept a robust covariance matrix in place of a classical covariance matrix as a user option.
 
-  4. The package will use a consistent convention for delivery of robust covariance and correlation matrix estimates for use in FactorAnalytics, PortfolioAnalytics and PerformanceAnalytics.
+4. The package will use a consistent convention for delivery of robust covariance and correlation matrix estimates for use in FactorAnalytics, PortfolioAnalytics and PerformanceAnalytics.
 
-  5. Complete documentation for each function will be provided, including key equations and examples, using Roxygen2.
+5. Complete documentation for each function will be provided, including key equations and examples, using Roxygen2.
 
-  6. Specific functionality demos and vignettes will be provided, with the choices to be determined by mutual agreement with the project mentors (see below).
+6. Specific functionality demos and vignettes will be provided, with the choices to be determined by mutual agreement with the project mentors (see below).
 
 **References:**
 
