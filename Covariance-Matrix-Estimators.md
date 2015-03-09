@@ -68,11 +68,7 @@ Todorov, V. and Filzmoser, P. (2009). “An Object Oriented Framework for Robust
 **Related work:** Similar packages like `xtable` provides an alternative solution by already supporting more R classes, but e.g. `xtable` can only return HTML or LaTeX syntax, which is out of scope in general markdown documents to be converted to various file formats. Another similar solution can be found bundled with `knitr`, but `kable` is a very simple table generator by design, so `pander` can be a great add-on. In most cases, implementing the `pander` method of an R class is simply writing a wrapper around `summary` or checking the examples of `xtable`, `stargazer` or [`broom`](https://github.com/dgrtwo/broom), but some classes require special treatment (like `CrossTable`) due to the limitations of markdown. For example Pandoc's markdown does not support row and column-spanning.
 
 **Potential tasks:** 
-  * create new `pander` methods for not yet supported R classes
-  * implement new global options for tables and plots
-  * refactor `pandoc.table` to handle the variety of R objects (named vectors, tables, 2D tables, 3D crosstables and `ftable` objects) by transforming those to a standard format first instead of the currently active continuous checks and workarounds
-  * refactor `Pandoc.brew` (forked from `brew`)
-  * improve error handling and logging facilities
+  TBD
 
 **Skills required:**
 
@@ -82,24 +78,12 @@ Applicants should have:
   * Those with demonstrable experience with finance-related packages will be preferred.
   * A background in computer science or engineering with graduate training in finance is ideal.
 
-**Test:** Fork the package on [GH](https://github.com/Rapporter/pander) and create a pull-request implementing a method for `tables::tabular`. Quick and dirty solution:
+**Test:**
 
-```r
-> library(tables)
-> pander(as.matrix(tabular(as.factor(am) ~ (mpg+hp+qsec) * (mean+median), data = mtcars)))
+A successful applicant will:
+  * Discuss the proposed package functionality.
+  * Write development timeline for code implementation, documentation and testing.
+  * Provide a complete code example of a function with documentation that demonstrates familiarity with the tools listed above.
+  * Identify any personal commitments that conflicts for their time during summer 2014.
 
-------------- ----- ------ ----- ------ ----- ------
-               mpg          hp          qsec        
-
-as.factor(am) mean  median mean  median mean  median
-
-      0       17.15  17.3  160.3  175   18.18 17.82 
-
-      1       24.39  22.8  126.8  109   17.36 17.02 
-------------- ----- ------ ----- ------ ----- ------
-```
-Please note that `pander.tabular` should work with any number of variables with even complex table layouts.
-
-**Mentor:** [Gergely Daróczi](https://github.com/daroczig) ([@](mailto:daroczig {at} rapporter {dot} net)) and [László Szakács](http://www.planimeter.hu/about-2) ([@](mailto:cocinerox {at} gmail {dot} com)) as backup mentor
-
-**Disclaimer:** this proposal was partially covered in [2013](https://github.com/rstats-gsoc/gsoc2015/blob/master/RWiki/gsoc2013/rapport.txt) and [2014](https://github.com/rstats-gsoc/gsoc2015/blob/master/RWiki/gsoc2014/pander.txt). Looking forward to work with such talented student again this year.
+**Mentor:** [Doug Martin](http://depts.washington.edu/amath/staff-members/douglas-martin/) ([@](mailto:martinrd {at} comcast {dot} net))
