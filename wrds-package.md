@@ -13,7 +13,7 @@
   * Function(s) for aggregating/disaggregating and aligning data to different frequencies (i.e. quarterly, monthly, weekly)
   * Function(s) for interpolating missing data
 
-**Skills required:** literate programming experiences, so decent markdown and R experience is needed. In more details:
+**Skills required:** 
   * Knowledge of R and R package development
   * Ability to document R functions and data via Roxygen2
   * Ability to work with version control systems (R-forge/Github)
