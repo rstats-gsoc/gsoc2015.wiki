@@ -25,7 +25,7 @@
 | Spedicato, Giorgio A, MENTOR2                   | [[markovchain]] | C++, Rcpp,git | need student, need academic mentor | | |
 | Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | need student | | | 
 | Garrett Dancik, Yuanbin Ru | [[GEO-analysis-with-Shiny]] | | possible student | Jasmine Dumas (potential student)| | 
-| Drew Schmidt, Christian Heckendorf | Performance Analysis with [[pbdPAPI]] | | need student | | | 
+| Drew Schmidt, Christian Heckendorf, Wei-Chen Chen | Performance Analysis with [[pbdPAPI]] | | need student | | | 
 | Perry de Valpine, Chris Paciorek | [[NIMBLE compiler from part of R to C]]++ | C++ | need student | | |
 | Norm Matloff, Drew Schmidt | [[Rth]]: Parallel R Through Thrust | C++ | possible student | Shyam Venkataraman (potential student)  | | 
 | Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
