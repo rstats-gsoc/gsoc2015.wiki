@@ -29,4 +29,4 @@ None of these packages solves the problems we outlined above, but they each offe
 
 **Test:** Produce a simple shiny app that allows for a basic visual inspection of the iris dataset using ggplot2.  Post your solution on GitHub; you don't need anything more sophisticated than a server.r and ui.r.  As an example, you might display 2 variables (user's choice) and color them by group.  But feel free to get creative.
 
-**Mentor:** [Drew Schmidt](https://github.com/wrathematics) ([@](mailto:wrathematics {at} gmail {dot} com)),  [Christian Heckendorf](https://github.com/heckendorfc) ([@](mailto:heckendorfc {at} gmail {dot} com)) and [Wei-Chen Chen](https://github.com/snoweye) ([@](mailto:wccsnow {at} gmail {dot} com)).
+**Mentor:** [Drew Schmidt](https://github.com/wrathematics) ([@](mailto:wrathematics {at} gmail {dot} com)),  [Christian Heckendorf](https://github.com/heckendorfc) ([@](mailto:heckendorfc {at} gmail {dot} com)), and [Wei-Chen Chen](https://github.com/snoweye) ([@](mailto:wccsnow {at} gmail {dot} com)).
