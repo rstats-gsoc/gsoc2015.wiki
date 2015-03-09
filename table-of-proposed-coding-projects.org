@@ -30,5 +30,5 @@
 | Norm Matloff, Drew Schmidt | [[Rth]]: Parallel R Through Thrust | C++ | possible student | Shyam Venkataraman (potential student)  | | 
 | Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
 | Guy Yollin | [[wrds package]] | | need student | | | 
-| Doug Martin | [[covariance matrix estimators]] | | need student | | | 
+| Doug Martin | [[covariance matrix estimators]] | | possible student | Rohit Arora | | 
 | Chris Jewell, Barry Rowlingson | [[InFER]]: Inference For Epidemic-related Risk | C++, Makefile | need student | | |
