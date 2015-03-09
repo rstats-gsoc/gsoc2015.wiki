@@ -1,4 +1,4 @@
-## Turning R objects into Pandoc's markdown
+## Package development for Covariance Matrix Estimators
 
 **Summary:** There now exists a very wide range of methods for estimating covariance and correlation matrices for asset returns that are useful in risk models and mean-variance portfolio optimization.  The methods include shrinkage estimators, estimators for handling unequal histories, and robust estimators that are not much influenced by outliers, among others.  This project will create an R covariance estimators package for which the resulting estimators may by easily used in factor based risk models in the FactorAnalytics package, and in portfolio optimization in the PortfolioAnalytics package. The project will build on initial work on an R covariance matrix estimators package by Ross Bennett as part of his Research Assistant work in the University of Washington AMATH MS Degree program.
 
@@ -65,7 +65,7 @@ Scherer, B. and Martin, R. D. (2005). Modern Portfolio Optimization, Springer.
 
 Todorov, V. and Filzmoser, P. (2009). “An Object Oriented Framework for Robust Multivariate Analysis." Journal of Statistical Software, 32(3), 1{47. URL http://www.jstatsoft.org/v32/i03/}.
 
-**Related work:** Similar packages like `xtable` provides an alternative solution by already supporting more R classes, but e.g. `xtable` can only return HTML or LaTeX syntax, which is out of scope in general markdown documents to be converted to various file formats. Another similar solution can be found bundled with `knitr`, but `kable` is a very simple table generator by design, so `pander` can be a great add-on. In most cases, implementing the `pander` method of an R class is simply writing a wrapper around `summary` or checking the examples of `xtable`, `stargazer` or [`broom`](https://github.com/dgrtwo/broom), but some classes require special treatment (like `CrossTable`) due to the limitations of markdown. For example Pandoc's markdown does not support row and column-spanning.
+**Related work:** TBD
 
 **Potential tasks:** 
   TBD
