@@ -31,4 +31,5 @@
 | Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
 | Guy Yollin | [[wrds package]] | | need student | | | 
 | Doug Martin | [[covariance matrix estimators]] | | possible student | Rohit Arora | | 
+| Eric Zivot | [[factorAnalytics]] package | | need student | | | 
 | Chris Jewell, Barry Rowlingson | [[InFER]]: Inference For Epidemic-related Risk | C++, Makefile | need student | | |
