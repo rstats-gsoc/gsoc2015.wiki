@@ -10,7 +10,7 @@
   * Optimizing the package functions and rewriting internals in Rcpp, where appropriate.
   * Improve the plotting and exporting facilities.
   * Improve the algoritms to perform the "probabilistic analysis": classifying states, the nature of the DTMC first hitting time distribution. Some non exaustive references can be found in [Takis](http://www2.math.uu.se/~takis/L/McRw/mcrw.pdf)
-  * Improve the estimation process (confidence interval of parameters using LogLikelihood, implementing parameter estimation by Expectation Maximization ).
+  * Improve the estimation process (confidence interval of parameters using LogLikelihood, implementing parameter estimation by Expectation Maximization ). See [Monika] (http://www.ewi.tudelft.nl/fileadmin/Faculteit/EWI/Over_de_faculteit/Afdelingen/Applied_Mathematics/Risico_en_Beslissings_Analyse/Theses/MSkuriat_thesis.pdf) for some suggestions.
   * Add some other inferential functionalities (e.g. testing if an empirical process come from a stated DTMC process, verifying if a statistical process comes from a first order DTMC)
   * Provide support for two or higher order DTMC.
 
