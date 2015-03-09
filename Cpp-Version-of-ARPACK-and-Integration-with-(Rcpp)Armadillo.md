@@ -21,6 +21,6 @@ All the software packages above are based on the FORTRAN 77 version of `ARPACK`.
 
 **Test:** A piece of C++ code to calculate the largest three eigenvalues of a 10x10 symmetric real matrix.
 
-**Mentor:** [Dirk Eddelbuettel](https://github.com/eddelbuettel) ([@](mailto:edd {at} debian {dot} org)) and Ryan Curtin ([@](mailto:ryan {at} ratml {dot} org))
+**Mentor:** [Dirk Eddelbuettel](https://github.com/eddelbuettel) ([@](mailto:edd {at} debian {dot} org)), Ryan Curtin ([@](mailto:ryan {at} ratml {dot} org)) and [Drew Schmidt](https://github.com/wrathematics) (as a backup mentor [@](mailto:wrathematics {at} gmail {dot} com))
 
 **A solution to the test:** The [arpack-arma repository](https://github.com/yixuan/arpack-arma) by Yixuan Qiu provides a solution to the test.
