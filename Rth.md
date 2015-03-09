@@ -19,4 +19,4 @@ In this project, we hope to extend Rth functionality to include an interface to 
   
 **Test:** Write a C/C++ function, callable by R (use of Rcpp is fine) that solves a simple numerical problem (e.g., sum of elements of a vector), and (correctly) uses OpenMP to perform the operation in parallel.
 
-**Mentor:** [Norm Matloff](nsmatloff .AT. ucdavis.edu) and [Drew Schmidt](mailto:wrathematics .AT. gmail.com) 
+**Mentor:** [Norm Matloff](https://github.com/matloff) ([@](mailto:nsmatloff {at} ucdavis {dot} edu)) and [Drew Schmidt](https://github.com/wrathematics) ([@](mailto:wrathematics {at} gmail {dot} com))
