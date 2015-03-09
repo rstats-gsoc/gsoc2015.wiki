@@ -6,6 +6,8 @@
 
 In this project, we hope to extend Rth functionality to include an interface to the [Thrust Graph Library](http://code.google.com/p/thrust-graph/), to bring parallel graph computations to R.  In addition, we intend to include some basic graphics capabilities for existing Rth routines.
 
+We will be providing students who are in the United States (or have a professional affiliation there) with access to NSF supercomputing resources.  These will enable the student to perform development and testing with many cores (16+) and an NVIDIA GPU, without needing to purchase special hardware.
+
 **Related work:**  The current gold standard for network analysis in R is [igraph](http://igraph.org/r/).  While igraph is a *spectacular* package, it is inherently serial.  This project would have vastly reduced functionality compared to igraph; but for certain computationally expensive graph operations, the Rth approach (same code/different parallel backend) is compelling.
 
 **Potential tasks:**
@@ -16,6 +18,7 @@ In this project, we hope to extend Rth functionality to include an interface to 
 **Skills required:** 
   * C++
   * Parallel programming background.
+  * Ability to work in a remote Linux environment strongly preferred.
   
 **Test:** Write a C/C++ function, callable by R (use of Rcpp is fine) that solves a simple numerical problem (e.g., sum of elements of a vector), and (correctly) uses OpenMP to perform the operation in parallel.
 
