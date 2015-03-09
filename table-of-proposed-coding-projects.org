@@ -26,4 +26,5 @@
 | Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | need student | | | 
 | Garrett Dancik, Yuanbin Ru | [[GEO-analysis-with-Shiny]] | | possible student | Jasmine Dumas (potential student)| | 
 | Drew Schmidt, Christian Heckendorf | [[pbdPAPI]] | | need student | | | 
-| Perry de Valpine, Chris Paciorek | [[NIMBLE compiler from part of R to C++]] | C++ | need student | | |
+| Perry de Valpine, Chris Paciorek | [[NIMBLE compiler from part of R to C++]] | C++ | need student | Shyam Venkataraman (potential student) | |
+| Norm Matloff, Drew Schmidt | [[Rth]] | C++ | possible student |  | | 
