@@ -30,3 +30,4 @@
 | Norm Matloff, Drew Schmidt | [[Rth]]: Parallel R Through Thrust | C++ | possible student | Shyam Venkataraman (potential student)  | | 
 | Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
 | Guy Yollin | [[wrds package]] | | need student | | | 
+| Doug Martin | [[covariance matrix estimators]] | | need student | | | 
