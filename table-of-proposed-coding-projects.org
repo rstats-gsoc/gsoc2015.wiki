@@ -28,4 +28,4 @@
 | Drew Schmidt, Christian Heckendorf | Performance Analysis with [[pbdPAPI]] | | need student | | | 
 | Perry de Valpine, Chris Paciorek | [[NIMBLE compiler from part of R to C]]++ | C++ | need student | | |
 | Norm Matloff, Drew Schmidt | [[Rth]]: Parallel R Through Thrust | C++ | possible student | Shyam Venkataraman (potential student)  | | 
-| Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | | need student | | |
+| Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
