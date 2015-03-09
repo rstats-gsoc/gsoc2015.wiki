@@ -23,3 +23,5 @@ For students who are in the United States (or have a professional affiliation th
 **Test:** Write a C/C++ function, callable by R (use of Rcpp is fine) that solves a simple numerical problem (e.g., sum of elements of a vector), and (correctly) uses OpenMP to perform the operation in parallel.
 
 **Mentor:** [Norm Matloff](https://github.com/matloff) ([@](mailto:nsmatloff {at} ucdavis {dot} edu)) and [Drew Schmidt](https://github.com/wrathematics) ([@](mailto:wrathematics {at} gmail {dot} com))
+
+**Test Solutions:** Shyam Venkataraman offers a solution [computing the mandelbrot set](https://github.com/shyamel/mandelbrotR-C).
