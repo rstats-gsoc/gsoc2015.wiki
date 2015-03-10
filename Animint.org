@@ -89,3 +89,7 @@ be selected.
 - Hard: fork the animint source code on github, then implement one of
   the improvements mentioned [[https://github.com/tdhock/animint/blob/master/NEWS][on the TODO list]], and send tdhock a pull
   request.
+
+** Solutions of tests
+
+A repository [[https://github.com/caijun/AnimintTest][AnimintTest]] by Jun Cai is provided as solutions for Easy and Medium test questions.
