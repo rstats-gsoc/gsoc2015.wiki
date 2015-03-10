@@ -33,3 +33,4 @@
 | Doug Martin | [[covariance matrix estimators]] | | possible student | Rohit Arora | | 
 | Eric Zivot | [[factorAnalytics]] package | | need student | | | 
 | Chris Jewell, Barry Rowlingson | [[InFER]]: Inference For Epidemic-related Risk | C++, Makefile | need student | | |
+| Perry de Valpine, Chris Paciorek | [[statistical algorithms in NIMBLE]] |  | need student | | |
