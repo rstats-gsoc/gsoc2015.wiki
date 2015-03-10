@@ -22,6 +22,6 @@
   * Basic knowledge of github.
 
 **Test:** 
-Laplace's method can be used to approximate integrals of the form E(h(theta)|y) where the expectation is with respect to the posterior distribution for theta given the data, y, as discussed in (Tierney & Kadane)[https://www.cs.cmu.edu/~tom/10-702/laplace.pdf] (Journal of the American Statistical Association (1986) 81:82-86).  Assuming you have an R function that evaluates the posterior density for the model, where theta is the first argument, and an R function that implements the function h(), where theta is the first argument, write an R function that implements Laplace's method to estimate the expectation. 
+Laplace's method can be used to approximate integrals of the form E(h(theta)|y) where the expectation is with respect to the posterior distribution for theta given the data, y, as discussed in [Tierney & Kadane](https://www.cs.cmu.edu/~tom/10-702/laplace.pdf) (Journal of the American Statistical Association (1986) 81:82-86).  Assuming you have an R function that evaluates the posterior density for the model, where theta is the first argument, and an R function that implements the function h(), where theta is the first argument, write an R function that implements Laplace's method to estimate the expectation. 
 
 **Mentor:** [Perry de Valpine](http://nature.berkeley.edu/~pdevalpine/) ([@](mailto:pdevalpine {at} berkeley {dot} edu)) and [Chris Paciorek](http://www.stat.berkeley.edu/~paciorek/) ([@](mailto:paciorek {at} stat {dot} berkeley {dot} edu)) as backup mentor
