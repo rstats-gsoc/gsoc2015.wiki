@@ -1,3 +1,11 @@
+** What does the mentor "soft deadline" for project proposals mean?
+
+This deadline is simply a suggestion for mentors to post their project ideas well before the Google deadline, so students can begin work on tests and submit them to mentors, and then after that still have enough time to write an application and submit it to Google. During time between the mentor "soft deadline" for project proposals and the beginning of student applications, mentors can still add projects, but the earlier the project is posted, the more likely you are to find a capable student.
+
+** When will projects be evaluated/accepted/dropped?
+
+After the hard deadline for student applications to Google, mentors and org admins will rate all student applications. Google will assign us funding for a certain number of students, and only the top projects will be funded.
+
 ** After a mentor has written a project idea, how much time should he/she expect to spend reviewing potential students? 
 
 If you write a good project test then you should be able to quickly
