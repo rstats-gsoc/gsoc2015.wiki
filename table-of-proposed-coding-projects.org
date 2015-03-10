@@ -14,7 +14,7 @@
 | NAME1, NAME2       | [[COPY THIS Proposal Template]] |  ||||
 | Eun-kyung Lee, Di Cook | [[nlmeviz]] | | possible student | Nafiz Hamid (potential student) ||
 | Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | possible student | Lindsay Rutter (potential student) | |
-| C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | need student |          |         |
+| C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | need student | Jun Cai (potential student) |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
 | John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | possible student | Xin Zhou(potential student) | |
 |                    | [[Convex optimization modeling language]] |  | need refined proposal, 2 mentors, student | | |
