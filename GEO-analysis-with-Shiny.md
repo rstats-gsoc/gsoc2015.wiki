@@ -6,6 +6,8 @@
 
 **Related work:** From within R, users can download GEO datasets and extract relevant information using the 'GEOquery' library (http://bioconductor.org/packages/release/bioc/html/GEOquery.html). 
 
+**Question from Toby Dylan Hocking, 10 March 2015** Interesting project idea, but isn't there much more related work? What other web applications are available? Can you discuss why Galaxy in particular isn't good enough? 
+
 **Potential tasks (to be implemented within a web interface using Shiny):** 
   * Download a GEO series selected by the user, extract gene expression and phenotypic information
   * Pull out the gene expression values for a desired gene
