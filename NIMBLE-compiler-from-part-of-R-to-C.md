@@ -22,6 +22,6 @@
   * Desired: Knowledge of compiler concepts such as a parse tree / abstract syntax tree and symbol table.
   * The last two skills are a bit specialized so please apply if you are interested and willing to learn.
 
-**Test:** An R function that takes a call object as an argument and returns the same call with "2" appended to all variable names.  For example, GSoCtest(quote(foo(a + hw(b + exp(c*5))))) would return a call object containing foo(a2 + hw(b2 + exp(c2*5))).
+**Test:** An R function that takes a call object as an argument and returns the same call with "2" appended to all variable names.  For example, GSoCtest(quote(foo(a + hw(b + exp(c \* 5))))) would return a call object containing foo(a2 + hw(b2 + exp(c2 \* 5))).
 
 **Mentor:** [Perry de Valpine](http://nature.berkeley.edu/~pdevalpine/) ([@](mailto:pdevalpine {at} berkeley {dot} edu)) and [Chris Paciorek](http://www.stat.berkeley.edu/~paciorek/) ([@](mailto:paciorek {at} stat {dot} berkeley {dot} edu)) as backup mentor
