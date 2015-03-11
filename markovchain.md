@@ -17,7 +17,8 @@
 
 **Skills required:** deep knowledge of probability, stochastic processes, R and Cpp programming. In more details:
   * Knowledge of underlying DTMC proprieties and algorithms to perform states classification,
-  * R experience and Rcpp, since one goal of this project is to fasten the package using Rcpp
+  * Experience with R and Rcpp, since one goal of this project is to fasten the package using Rcpp
+  * Knowledge of R packages creation.
   * at least a basic [git](http://git-scm.com/documentation) knowledge (e.g. branching) and experience with [GitHub](http://learn.github.com/p/intro.html).
 
 **Test:** Fork the package on [GH](https://github.com/spedygiorgio/markovchain) and create a pull-request implementing an Rcpp version of markovchainFit function and underlying hidden support functions, within the current end - user interface (it is possible to add parameter to the function or slots to the output objects not to remove any of them). If the candidate is able to implement the estimation of confidence interval for MLE fits it would be a greatly appreciated plus.
