@@ -66,8 +66,8 @@ Applicants should have:
   time during the coming summer.
   
 ## Mentors
-Brian Peterson is one of the primary authors of these packages, and has previously mentored GSoC projects. 
+Brian Peterson ([@](mailto:brian {at} braverock {dot} com)) is one of the primary authors of these packages, and has previously mentored GSoC projects. 
 
-Peter Carl is one of the primary authors of these packages, and has previously mentored GSoC projects.
+Peter Carl ([@](mailto:peter {at} braverock {dot} com)) is one of the primary authors of these packages, and has previously mentored GSoC projects.
 
-Ross Bennett is a contributor to these packages, and has previously participated in GSoC as a student.
+Ross Bennett ([@](mailto:rossbennett34 {at} gmail {dot} com)) is a contributor to these packages, and has previously participated in GSoC as a student.
