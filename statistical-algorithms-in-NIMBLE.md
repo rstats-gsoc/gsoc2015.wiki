@@ -9,7 +9,7 @@
 **Potential tasks:** 
   * Get up to speed on programming in NIMBLE within R.
   * Prioritize algorithms to implement.
-  * Implement the algorithm in NIMBLE.
+  * Implement algorithm(s) in NIMBLE.
   * Write unit tests of new functionality.
   * Write documentation.
 
