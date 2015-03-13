@@ -1,12 +1,12 @@
-====== Header ======
+## Header
 Integrate xts::plot.xts functionality in quantmod and !PerformanceAnalytics
  
-===== Summary ===== 
+## Summary
 
 Integrate `xts::plot.xts` functionality to replace charting functions in 
 quantmod and !PerformanceAnalytics R packages.
 
-===== Description =====
+## Description
 The main charting "engine" for `xts::plot.xts` and associated functions in the 
 `xts` package is based on the `quantmod::chart_Series`. While `chart_Series` was
 developed specifically for financial OHLC time series, `plot.xts` builds on
@@ -18,7 +18,7 @@ maintainability.
 TBD: more specifics for integrating plot.xts functionality into 
 `PerformanceAnalytics::charts.*`, `quantmod::add_*`, and `quantmod::chart_Series`.
 
-==== General ====
+## General
 
 The student in this project will develop a list of specific functions 
 identified from this outline in !PerformanceAnalytics and quantmod that will
@@ -33,13 +33,13 @@ functional documentation to show how the functions might be used, perhaps with
 some extended examples.
 
 
-==== References ====
+## References
   * [https://r-forge.r-project.org/projects/returnanalytics/ ReturnAnalytics on R-Forge]
   * [https://github.com/joshuaulrich/xts xts on Github]
   * [https://github.com/joshuaulrich/quantmod quantmod on Github]
 
 
-===== Skills required ===== 
+## Skills required
 Applicants should have:
   * Prior experience using or developing in R, and comfort with tools such as 
   svn, git, Roxygen2, LaTeX (for equations in particular), and familiarity with 
@@ -50,7 +50,7 @@ Applicants should have:
   finance would likely be ideal.
 
 
-===== Test =====
+## Test
 
   * Discuss the list of proposed functionality for inclusion in quantmod and 
   !PerformanceAnalytics.
@@ -65,7 +65,7 @@ Applicants should have:
   * Clearly identify any other commitments or possible conflicts for their 
   time during the coming summer.
   
-===== Mentor ===== 
+## Mentors
 Brian Peterson is one of the primary authors of these packages, and has previously mentored GSoC projects. 
 
 Peter Carl is one of the primary authors of these packages, and has previously mentored GSoC projects.
