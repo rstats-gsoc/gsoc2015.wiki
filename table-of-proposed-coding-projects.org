@@ -34,5 +34,5 @@
 | Eric Zivot | [[factorAnalytics]] package | | need student | | | 
 | Chris Jewell, Barry Rowlingson | [[InFER]]: Inference For Epidemic-related Risk | C++, Makefile | need student | | |
 | Perry de Valpine, Chris Paciorek | [[statistical algorithms in NIMBLE]] |  | need student | | |
-| Dirk Eddelbuettel, other RcppCore members | [[Rcpp Extensions]] | C++ | need student(s) | | |
+| Dirk Eddelbuettel, other RcppCore members | [[Extend Rcpp]] | C++ | need student(s) | | |
 | Brian Peterson, Peter Carl, Ross Bennett | [[plot.xts Integration]] || need student(s) | | |
