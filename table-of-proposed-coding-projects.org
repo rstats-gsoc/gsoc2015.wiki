@@ -21,7 +21,7 @@
 | Bernd Bischl (general), Lars Kotthoff + Julia Schiffner (Visualization), Michel Lang (Hyperparameters / Tuning), Aydin Demircioglu (Ensembles)   | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][mlr - Machine Learning in R]] We list 3 project proposals there| no | Mentor: Each project has 2 or 3 mentors. Students: We have ca 12 applications, we are currently selecting. Proposals: Nearly done, fine tuning a bit.  | | |
 | M Corvellac, C Parmer       | [[ggplotly]] |  | need student  | | |
 |Dirk Eddelbuettel, Ryan Curtin, Drew Schmidt (backup)| [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]] | C++ | need student | Yixuan Qiu (potential student) ||
-| Spedicato, Giorgio A, Cinzia Viroli                   | [[markovchain]] | C++, Rcpp,git | four student candidates | | |
+| Spedicato, Giorgio A, Cinzia Viroli, Christophe Dutang | [[markovchain]] | C++, Rcpp,git | four student candidates | | |
 | Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | need student | | | 
 | Garrett Dancik, Yuanbin Ru | [[GEO-analysis-with-Shiny]] | | possible student | Jasmine Dumas (potential student)| | 
 | Drew Schmidt, Christian Heckendorf, Wei-Chen Chen | Performance Analysis with [[pbdPAPI]] | | need student | | | 
