@@ -4,7 +4,7 @@
 
 **Description:** the markovchain package contains classes and methods to easily handle Discrete Time Markov Chain (DTMC) processes. In addition it provides basic functionality for probabilistic analysis (e.g. classification of states) and some statistical inference (estimating the parameters by Maximum Likelihood). The package is experiencing some fortune since it is quite easy to be used. It is needed both internal code optimization (keeping the end - user interface the same) as well as enhancements in the statistical and probabilistic functions provided (more fitting methods, improved algorithms to classify states).
 
-**Related work:** The package's vignette provide a very good introduction. Other packages that it is worth to inspect are `clickstream` and `depmixS4`. Suggestions on functionalities that could be added can be found in the references cited in the vignettes for example: Discrete-Time Markov Models, Bremaud (1999); Probability Book, Chapter 11, Snell.
+**Related work:** The package's vignette provide a very good introduction. Other packages that it is worth to inspect are `clickstream` and `depmixS4`. Suggestions on functionalities that could be added can be found in the references cited in the vignettes for example: Discrete-Time Markov Models, Bremaud (1999); Probability Book, Chapter 11, Snell; Markov Chains, J.R. Norris, 1998.
 
 **Potential tasks:** 
   * Optimizing the package functions and rewriting internals in Rcpp, where appropriate.
@@ -25,4 +25,4 @@
 
 **Mentor:** [Giorgio Alfredo Spedicato](https://github.com/spedygiorgio/) ([@](mailto:spedygiorgio{at}gmail {dot}com) and [Cinzia Viroli] ([@](mailto:cinzia.viroli{at}unibo{dot}it) as academic mentor.
 
-**Disclaimer:** A reduced version of existing vignette is going to be submitted to R Journal. The student will be proposed to contribute as a cohautor in a forthcoming submission to JSS regarding DTMC estimation if he willls
+**Disclaimer:** A reduced version of existing vignette is going to be submitted to R Journal. The student will be proposed to contribute as a cohautor in a forthcoming submission to JSS regarding DTMC estimation if he will.
