@@ -23,6 +23,6 @@
 
 **Test:** Fork the package on [GH](https://github.com/spedygiorgio/markovchain) and create a pull-request implementing an Rcpp version of markovchainFit function and underlying hidden support functions, within the current end - user interface (it is possible to add parameter to the function or slots to the output objects not to remove any of them). If the candidate is able to implement the estimation of confidence interval for MLE fits it would be a greatly appreciated plus.
 
-**Mentor:** [Giorgio Alfredo Spedicato](https://github.com/spedygiorgio/) ([@](mailto:spedygiorgio{at}gmail {dot}com) and [Cinzia Viroli] ([@](mailto:cinzia.viroli{at}unibo{dot}it) as academic mentor.
+**Mentor:** [Giorgio Alfredo Spedicato](https://github.com/spedygiorgio/) ([@](mailto:spedygiorgio{at}gmail {dot}com), [Cinzia Viroli] ([@] mailto:cinzia.viroli{at}unibo{dot}it) and [Crhistophe Dutang] ([@] mailto:dutangc{at}gmail{dot}com) as academic mentor.
 
 **Disclaimer:** A reduced version of existing vignette is going to be submitted to R Journal. The student will be proposed to contribute as a cohautor in a forthcoming submission to JSS regarding DTMC estimation if he will.
