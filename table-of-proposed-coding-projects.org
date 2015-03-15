@@ -12,8 +12,8 @@
 | Mentors            | Proposal    | Non-R languages? | Status       | Students | Results |
 |--------------------+-------------+------------------+--------------+----------+---------|
 | NAME1, NAME2       | [[COPY THIS Proposal Template]] |  ||||
-| Eun-kyung Lee, Di Cook | [[nlmeviz]] | | possible student | Nafiz Hamid (potential student) ||
-| Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | possible student | Lindsay Rutter (potential student) | |
+| Eun-kyung Lee, Di Cook | [[nlmeviz]] | | have student | Nafiz Hamid  ||
+| Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | have student | Lindsay Rutter  | |
 | C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | possible student | Jun Cai |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
 | John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | possible student | Xin Zhou | |
