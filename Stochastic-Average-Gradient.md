@@ -43,3 +43,8 @@ After completing your tests, please post a link to your files below.
 
 [RGallery package](https://github.com/xinchoubiology/RGallery) by Eric Xin Zhou is provided as a solution 
 for these 3 test questions.
+
+## A proposed solution to the tests
+
+The [gpuClassifieR](https://github.com/IshmaelBelghazi/gpuClassifieR) by Ishmael B.  
+A linear classifier with a gradient descent trainer implemented in R, C and CUDA was developped as a solution to the proposed tests.
