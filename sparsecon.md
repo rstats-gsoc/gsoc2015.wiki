@@ -1,6 +1,6 @@
 ## Scalable High-Dimensional Sparse Concentration Matrix Estimation
 
-**Summary:** Implementing a new R package for scalable concentration matrix estimation with efficient parallel processing.
+**Summary:** Implementing a new R package for scalable sparse concentration matrix estimation with efficient parallel processing.
 
 **Description:** Under Gaussian modeling, sparse concentration matrix gives an undirected graphical structure of covariates called the Gaussian Markov random field. Such graphical structure is of interest to aid understanding of high-throughput genomics or large social networks data. Due to high dimensionality in data, efficient estimation through parallel computation is very desired. This new package will implement the neighborhood-selection algorithm by Meinshausen and Bühlmann (2006) and the algorithm based on Dantzig selector by Yuan (2010). Both algorithms fit very well for parallelization and can be implemented sharing a large portion of code. Their subpblems can be solved using existing R packages, such as [`glmnet`](http://cran.r-project.org/web/packages/glmnet/) and [`flare`](http://cran.r-project.org/web/packages/flare/). 
 
