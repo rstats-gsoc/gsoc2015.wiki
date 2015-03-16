@@ -34,4 +34,4 @@ Several parallelization supporting packages will be considered, for shared-memor
 
  * Meinshausen, N. and Bühlmann, P. (2006) High dimensional graphs and variable selection with the lasso. Annals of Statistics, 34, pp1436-1462.
 
- * Yuan, M., High Dimensional Inverse Covariance Matrix Estimation via Linear Programming, Journal of Machine Learning Research, 11, pp2261--2286.
+ * Yuan, M. (2010) High Dimensional Inverse Covariance Matrix Estimation via Linear Programming, Journal of Machine Learning Research, 11, pp2261--2286.
