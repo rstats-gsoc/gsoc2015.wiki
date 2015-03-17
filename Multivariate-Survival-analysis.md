@@ -35,8 +35,8 @@ The successful applicant should be able to demonstrate a basic understanding in 
 5. Repeat on Steps 2-3 but with the log-normal frailty distribution instead of gamma.
 6. Develop a suggested plan for the project, including a timeline for the development of the code, its documentation, and the testing stage.    
 
-**Test results**
-Vinnie Monaco [proposal](https://github.com/vmonaco/gsoc-survival) and completed test (in Appendix B). To leave public feedback, open an issue there.
+**Test results:**  
+Vinnie Monaco: [proposal](https://github.com/vmonaco/gsoc-survival) and completed test (in Appendix B). To leave public feedback, open an issue there.
 
 
 **Mentors:**  
