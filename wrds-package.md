@@ -13,6 +13,8 @@
   * Function(s) for aggregating/disaggregating and aligning data to different frequencies (i.e. quarterly, monthly, weekly)
   * Function(s) for interpolating missing data
 
+**WRDS requirement:** Student must have access to Wharton Research Data Services through their university; unfortunately, project mentors cannot provide this required resource.
+
 **Skills required:** 
   * Knowledge of R and R package development
   * Ability to document R functions and data via Roxygen2
