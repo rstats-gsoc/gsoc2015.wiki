@@ -2,7 +2,7 @@
 
 **Summary:** Create a new R package for working with data from the CRSP/Compustat Merged (CCM) database from Wharton Research Data Services (WRDS).
 
-**Description:** WRDS is a web-based business data research service from The Wharton School at the University of Pennsylvania.  It is a common portal for accessing the Compustat database of corporate fundamental data and the CRSP database of security prices and returns.  This data is typically downloaded in large flat files which need subsequent ECTL operations performed prior to the data being usable for research and modeling.  The wrds package is intended to automate and simply this ECTL process thus significantly minimizing the time and effort required to begin research using CCM data. 
+**Description:** WRDS (https://wrds-web.wharton.upenn.edu/wrds/) is a web-based business data research service from The Wharton School at the University of Pennsylvania.  It is a common portal for accessing the Compustat database of corporate fundamental data and the CRSP database of security prices and returns.  This data is typically downloaded in large flat files which need subsequent ECTL operations performed prior to the data being usable for research and modeling.  The wrds package is intended to automate and simply this ECTL process thus significantly minimizing the time and effort required to begin research using CCM data. 
 
 **Related work:** There are other projects to facilitate the downloading of data from WRDS via MATLAB and Python, however, the authors are not aware of an R package that supports this process.
 
