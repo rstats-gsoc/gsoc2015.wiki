@@ -44,4 +44,4 @@ Students, please post links to your test results below. Doing more tests and mor
 
 ** Test Solutions
 
-The repository [[https://github.com/da-ta-vinci21/TravisTests][TravisTests]] has been provided by Akash Tandon as solutions for the Easy and Medium test questions.
+The repository [[https://github.com/da-ta-vinci21/TravisTests][TravisTests]] has been provided by Akash Tandon as solutions for the Easy, Medium and Hard test questions.
