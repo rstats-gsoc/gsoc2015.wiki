@@ -36,4 +36,4 @@
 | Perry de Valpine, Chris Paciorek | [[statistical algorithms in NIMBLE]] |  | need student | | |
 | Dirk Eddelbuettel, other RcppCore members | [[Extend Rcpp]] | C++ | need student(s) | | |
 | Brian Peterson, Peter Carl, Ross Bennett | [[plot.xts Integration]] || need student(s) | | |
-| Brian Peterson, Peter Carl | [[Convert Dowd's Code]] || need student(s) | | |
+| Brian Peterson, Peter Carl | [[Convert Dowd's Code]] | Matlab | need student(s) | | |
