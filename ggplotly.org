@@ -26,7 +26,7 @@ Please get in touch with [[https://github.com/chriddyp][Chris Parmer]] <chris@pl
 Do one or several --- doing more tests makes you more likely to
 be selected.
 - Easy: use the =ggplotly= function of the plotly package to upload a ggplot of your own design to Plotly. Send an image of the original ggplot (saved using the =png= graphics device in R) and a link to the plotly version in an email to Chris and Marianne.
-- Medium: To demonstrate knowledge of the Plotly API, manually construct a plotly JSON list in R (for the same data set that you used for the Easy test), and upload that to Plotly. Learn more about Plotly's JSON format in [Plotly's online R docs](https://plot.ly/r. 
+- Medium: To demonstrate knowledge of the Plotly API, manually construct a plotly JSON list in R (for the same data set that you used for the Easy test), and upload that to Plotly. Learn more about Plotly's JSON format in [Plotly's online R docs](https://plot.ly/r). 
 ```r
 py <- plotly("USER", "PASS")
 py$plotly(my.json.list)
