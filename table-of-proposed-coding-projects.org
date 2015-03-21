@@ -37,3 +37,4 @@
 | Dirk Eddelbuettel, other RcppCore members | [[Extend Rcpp]] | C++ | need student(s) | | |
 | Brian Peterson, Peter Carl, Ross Bennett | [[plot.xts Integration]] || need student(s) | | |
 | Brian Peterson, Peter Carl | [[Convert Dowd's Code]] | Matlab | need student(s) | | |
+| Islam Sediek | [[Natural language processing]] | HTML , Java , Database | need student(s)| | | 
