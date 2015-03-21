@@ -2,9 +2,9 @@
           ### Using (tm Package and NLP package) to answer  user's questions. 
 
 ## Description  
-          ### We will read a question from a web interface using (tm Package) then use (NLP Package) to break the question into tokenizers and convert it to matrix. then we can train a model to predict score using machine learning algorithm . finally use a UIMA to discover Knowledge to understand the question and search a database for the answer. This system can be used to build intelligent expert system in various fields. 
+          ### We will read a question from a web interface using (tm Package) then use (NLP Package) to break the question into tokenizers and convert it to matrix. then we can train a model to predict score using machine learning algorithm . finally use a UIMA to discover Knowledge to understand the question and search a database for the answer. This system can be used to build intelligent expert system in various fields.###  
  ## Related work  
-          ### This system can be a good beginning to more intelligent expert systems. 
+          ### This system can be a good beginning to more intelligent expert systems.###  
  ## Potential tasks
          ### 1- Create a web interface to enter the questions.
          ### 2- Use (tm package)to read the question. 
