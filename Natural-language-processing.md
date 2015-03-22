@@ -34,4 +34,4 @@ Knowledge about tm package and NLP package.
 R has built in linear regression Function lm().it take a formula that denote the target and the predictor variables and output a model object . take an e.g. of simple linear regression model analysis on the cars data set , we consider the horsepower as predictor variable to predict the car price so the powerful car has the higher price . visualize this property in scatter plot and perform the regression with the formula (price~horsepower).Observe the model coefficient by printing the model object. 
 
 ## Mentor
-Email : ????
+Email : islamsedtolan1@gmail.com
