@@ -31,6 +31,9 @@ Database and SQL.
 Knowledge about tm package and NLP package.
  
 ## Test
+
+** Need a test relevant to the project. This test is too simple **
+  
 R has built in linear regression Function lm().it take a formula that denote the target and the predictor variables and output a model object . take an e.g. of simple linear regression model analysis on the wine dataset , we consider the quality as predictor variable to predict the wine price so that the more quality has the higher price . visualize this property in scatter plot and perform the regression with the formula (price~quality).Observe the model coefficient by printing the model object. 
 
 ## Mentor
