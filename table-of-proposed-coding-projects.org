@@ -12,7 +12,7 @@
 | Mentors            | Proposal    | Non-R languages? | Status       | Students | Results |
 |--------------------+-------------+------------------+--------------+----------+---------|
 | NAME1, NAME2       | [[COPY THIS Proposal Template]] |  ||||
-| Sangkyun Lee       | [[sparsecon]] | | need student |||
+| Sangkyun Lee       | [[sparsecon]] | | have student | Janek Idziak ||
 | Eun-kyung Lee, Di Cook | [[nlmeviz]] | | have student | Nafiz Hamid  ||
 | Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | have student | Lindsay Rutter  | |
 | C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | possible student | Jun Cai |         |
