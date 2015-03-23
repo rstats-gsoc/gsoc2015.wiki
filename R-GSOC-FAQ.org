@@ -68,3 +68,7 @@ good application for that project.
 
 There is no mentor-only forum but you can get in touch with other
 mentors (as well as students) via the gsoc-r google group.
+
+** Can there be more than one student per R package?
+
+There can certainly be more than one student per R package, as long as the students are working on different aspects of the package, and that this is clearly reflected in their project proposals. However, if there is a lack of slots available from Google, we will prefer to allocate them 1 for each R package. In that case, mentors may have to make a choice between two (or more) good students.
