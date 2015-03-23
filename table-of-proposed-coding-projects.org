@@ -19,7 +19,9 @@
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
 | John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | possible student | Xin Zhou | |
 | TD Hocking, H Wickham                   | [[Test timings on Travis]] | git | possible student | Akash Tandon | |
-| Lars Kotthoff, Julia Schiffner (Visualization), Bernd Bischl, Michel Lang (Hyperparameters / Tuning), Aydin Demircioglu, Bernd Bischl (Ensembles, BB is co-mentor)[[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][More info on team]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][mlr - Machine Learning in R]] We list 3 project proposals there| no | Many student applications. Fitting students for all projects there. Rest: Done. | | |
+| [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Bernd Bischl, Michel Lang]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Improving mlr's hyperparameter and tuning system for efficient model selection]] | no | Have potential students. All done. | | |
+| [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Lars Kotthoff, Julia Schiffner, Bernd Bischl (if needed and other projects not selected) ]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Improving mlr's visualisations]] | no |  Have potential students. All done.  | | |
+|  [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Aydin Demircioglu, Bernd Bischl (co-mentor)]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Implement several ensemble SVMs in mlr]]  | no | Have potential students. All done.  | | |
 | M Corvellac, C Parmer       | [[ggplotly]] |  | need student  | | |
 |Dirk Eddelbuettel, Ryan Curtin, Drew Schmidt (backup)| [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]] | C++ | need student | Yixuan Qiu (potential student) ||
 | Spedicato, Giorgio A, Christophe Dutang | [[markovchain]] | C++, Rcpp,git | four student candidates | | |
