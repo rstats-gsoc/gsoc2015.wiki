@@ -217,7 +217,7 @@ Examples of tasks, challenges and goals (some may be optional):
 ## Mentors
 
 Any interested students should get in touch with
-Henrik Bengtsson (<henrik.bengtsson@ucsf.edu>) or 
+Henrik Bengtsson (<henrik.bengtsson@ucsf.edu>; Google Melange username/id: henrikb) or 
 Héctor Corrada Bravo (<hcorrada@umiacs.umd.edu>)
 as soon as possible so we can begin work on a more precise project
 proposal with specific goals and
