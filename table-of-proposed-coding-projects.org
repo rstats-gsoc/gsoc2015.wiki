@@ -23,7 +23,7 @@
 | M Corvellac, C Parmer       | [[ggplotly]] |  | need student  | | |
 |Dirk Eddelbuettel, Ryan Curtin, Drew Schmidt (backup)| [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]] | C++ | need student | Yixuan Qiu (potential student) ||
 | Spedicato, Giorgio A, Christophe Dutang | [[markovchain]] | C++, Rcpp,git | four student candidates | | |
-| Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | need student | | | 
+| Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | possible student | Vinnie Monaco | | 
 | Garrett Dancik, Yuanbin Ru | [[GEO-analysis-with-Shiny]] | | possible student | Jasmine Dumas (potential student)| | 
 | Drew Schmidt, Christian Heckendorf, Wei-Chen Chen | Performance Analysis with [[pbdPAPI]] | | need student | | | 
 | Perry de Valpine, Chris Paciorek | [[NIMBLE compiler from part of R to C]]++ | C++ | need student | | |
