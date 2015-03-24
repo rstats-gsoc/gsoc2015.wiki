@@ -30,7 +30,7 @@ Unlike spatial statistics, spatial econometrics has not developed well-tried pre
 * The estimation of the SARAR model by maximum likelihood is actually broken, try to find out why
 * For the sphet package, try to see what is needed to be in the object returned (and then what needs to be change)
 
-**Mentor:** [Roger Bivand] ([@](mailto:roger {dot} bivand {at} nhh {dot} no)) and [Millo Giovanni] ([@](mailto:giovanni {dot} millo {at} generali {dot} com)) as backup mentor.
+**Mentor:** Roger Bivand [@](mailto:roger {dot} bivand {at} nhh {dot} no) and Millo Giovanni [@](mailto:giovanni {dot} millo {at} generali {dot} com) as backup mentor.
 
 **References:**
 * Bivand RS (2002). "Spatial Econometrics Functions in R: Classes and Methods." Journal of Geographical Systems, 4, 405-421.
