@@ -27,8 +27,7 @@ packages that provide interactivity and/or animation are
 - The [[https://r-forge.r-project.org/scm/viewvc.php/pkg/?root=svgmaps][svgmaps]] package defines interactivity (hrefs, tooltips) in R
   code using igeoms, and exports SVG plots using gridSVG, but does not
   support showing/hiding data subsets (animint does). 
-- The [[https://github.com/rstudio/ggvis][ggvis]] package defines a grammar of interactive graphics that is
-  limited to a single plot (animint does several linked plots).
+- The [[https://github.com/rstudio/ggvis][ggvis]] package defines a grammar of interactive graphics that relies on [[https://github.com/rstudio/shiny][shiny]] reactivity model for most of its interactivity capabilities.
 - [[https://github.com/trifacta/vega][Vega]] can be used for describing plots in Javascript, but does not
   implement clickSelects/showSelected (animint does).
 - [[http://cran.r-project.org/web/packages/RIGHT/][RIGHT]] and [[http://dc-js.github.io/dc.js/][DC]] implement interactive plots for some specific plot
