@@ -28,14 +28,13 @@
 | Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | possible student | Vinnie Monaco | | 
 | Garrett Dancik, Yuanbin Ru | [[GEO-analysis-with-Shiny]] | | possible student | Jasmine Dumas (potential student)| | 
 | Drew Schmidt, Christian Heckendorf, Wei-Chen Chen | Performance Analysis with [[pbdPAPI]] | | need student | | | 
-| Perry de Valpine, Chris Paciorek | [[NIMBLE compiler from part of R to C]]++ | C++ | need student | | |
 | Norm Matloff, Drew Schmidt | [[Rth]]: Parallel R Through Thrust | C++ | possible student | Shyam Venkataraman (potential student)  | | 
 | Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
 | Guy Yollin | [[wrds package]] | | need student | | | 
 | Doug Martin | [[covariance matrix estimators]] | | possible student | Rohit Arora | | 
 | Eric Zivot | [[factorAnalytics]] package | | need student | | | 
 | Chris Jewell, Barry Rowlingson | [[InFER]]: Inference For Epidemic-related Risk | C++, Makefile | need student | | |
-| Perry de Valpine, Chris Paciorek | [[statistical algorithms in NIMBLE]] |  | need student | | |
+| Perry de Valpine, Chris Paciorek, Duncan Temple Lang | [[statistical algorithms in NIMBLE]] |  | need student | | |
 | Dirk Eddelbuettel, other RcppCore members | [[Extend Rcpp]] | C++ | need student(s) | | |
 | Brian Peterson, Peter Carl, Ross Bennett | [[plot.xts Integration]] || need student(s) | | |
 | Brian Peterson, Peter Carl | [[Convert Dowd's Code]] | Matlab | need student(s) | | |
