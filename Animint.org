@@ -92,4 +92,4 @@ be selected.
 
 ** Solutions of tests
 
-A repository [[https://github.com/caijun/AnimintTest][AnimintTest]] by Jun Cai is provided as solutions for Easy and Medium test questions.
+A repository [[https://github.com/caijun/AnimintTest][AnimintTest]] by Jun Cai is provided as solutions for the project tests.
