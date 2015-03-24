@@ -32,7 +32,7 @@ Unlike spatial statistics, spatial econometrics has not developed well-tried pre
 
 **Mentor:** [Roger Bivand] ([@](mailto:roger {dot} bivand {at} nhh {dot} no)) and [Millo Giovanni] ([@](mailto:giovanni {dot} millo {at} generali {dot} com)) as backup mentor.
 
-** References:**
+**References:**
 * Bivand RS (2002). "Spatial Econometrics Functions in R: Classes and Methods." Journal of Geographical Systems, 4, 405-421.
 * Bivand RS, Piras G (2015) "Comparing Implementations of Estimation Methods for Spatial Econometrics." Journal of Statistical Software, 63(18), 1-36
 * Millo G, Piras G (2012). "splm: Spatial Panel Data Models in R." Journal of Statistical Software, 47(1), 1-38.
