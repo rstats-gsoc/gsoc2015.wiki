@@ -8,7 +8,7 @@
     
 ```
 
-**Related work:
+**Related work:**
 
 **Potential tasks:** 
   * 
