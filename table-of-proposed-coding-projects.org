@@ -15,7 +15,7 @@
 | Sangkyun Lee       | [[sparsecon]] | | have student | Janek Idziak ||
 | Eun-kyung Lee, Di Cook | [[nlmeviz]] | | have student | Nafiz Hamid  ||
 | Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | have student | Lindsay Rutter  | |
-| C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | possible student | Jun Cai |         |
+| C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | possible student | Jun Cai, Kevin Ferris |         |
 | Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
 | John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | possible student | Xin Zhou | |
 | TD Hocking, H Wickham                   | [[Test timings on Travis]] | git | possible student | Akash Tandon | |
