@@ -27,4 +27,4 @@
 * Show ability for the discovery, retrieval, parsing and storing of data related to a single species from one or more SNS
 * Demonstrate ability to build a package
 
-**Mentor:** [Robert Guralnick] (mailto:robgur@gmail.com), [Javier Otegui] (http://about.me/jotegui) ([@] (mailto:javier.otegui@gmail.com)), [Jorge Soberón] (mailto:jsoberon@ku.edu)
+**Mentors:** [Robert Guralnick] (mailto:robgur@gmail.com), [Javier Otegui] (http://about.me/jotegui) ([@] (mailto:javier.otegui@gmail.com)), [Jorge Soberón] (mailto:jsoberon@ku.edu)
