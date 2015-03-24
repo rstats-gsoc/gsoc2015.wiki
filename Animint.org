@@ -92,6 +92,6 @@ be selected.
 
 ** Solutions of tests
 
-A repository [[https://github.com/caijun/AnimintTest][AnimintTest]] by Jun Cai is provided as solutions for the project tests.
+A repository [[https://github.com/caijun/AnimintTest][AnimintTest]] by Jun Cai is provided as solutions to the project tests.
 
 [[https://github.com/kferris10/AnimintTest][A second set of solutions]] is provided by Kevin Ferris.
