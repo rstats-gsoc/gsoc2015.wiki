@@ -2,7 +2,7 @@
 
 **Summary:** Extending the predict methods of [spdep](http://cran.r-project.org/web/packages/spdep/index.html), [splm](http://cran.r-project.org/web/packages/splm/index.html) and [sphet](http://cran.r-project.org/web/packages/sphet/index.html) packages with new predictors from the research literature.
 
-**Description:** Today, there is only one predict method implemented in spdep for the LAG and Durbin models (see `r predict.sarlm`  and  R. Bivand (2002), Journal of Geographical Systems). No predict functions are included in splm and sphet. The goal of this proposal is to develop predict methods according to recent developments in the spatial econometrics literature.
+**Description:** Today, there is only one predict method implemented in spdep for the LAG and Durbin models (see `predict.sarlm`  and  R. Bivand (2002), Journal of Geographical Systems). No predict functions are included in splm and sphet. The goal of this proposal is to develop predict methods according to recent developments in the spatial econometrics literature.
 
 In- and out-of-sample predictors of spatial econometrics models are different from the classical OLS predictor by the nature of these models: including lagged variable(s) makes the computation of the conditional expected value of Y more complicated. There are recent developments in the literature about new in- and out-of-sample predictors, for example on the LAG model, see [C.Thomas et al. (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=fr).
 
