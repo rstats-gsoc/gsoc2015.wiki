@@ -32,10 +32,10 @@ Unlike spatial statistics, spatial econometrics has not developed well-tried pre
 
 **Mentor:** [Roger Bivand] ([@](mailto:roger {dot} bivand {at} nhh {dot} no)) and [Millo Giovanni] ([@](mailto:giovanni {dot} millo {at} generali {dot} com)) as backup mentor.
 
-** References **
+** References:**
 * Bivand RS (2002). "Spatial Econometrics Functions in R: Classes and Methods." Journal of Geographical Systems, 4, 405-421.
 * Bivand RS, Piras G (2015) "Comparing Implementations of Estimation Methods for Spatial Econometrics." Journal of Statistical Software, 63(18), 1-36
 * Millo G, Piras G (2012). "splm: Spatial Panel Data Models in R." Journal of Statistical Software, 47(1), 1-38.
 *Millo G (2014). "Maximum likelihood estimation of spatially and serially correlated panels with random effects". Computational Statistics & Data Analysis 71 (March), 914-933.
 * Piras G (2010). "sphet: Spatial Models with Heteroskedastic Innovations in R." Journal of Statistical Software, 35(1), 1-21.
-* [Thomas and al. (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=fr)
+* [Thomas and al. (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=en). "About predictions in spatial autoregressive models: Optimal and almost optimal strategies", TSE Working Paper, n. 13-452, December 18, 2013, revised September 2014.
