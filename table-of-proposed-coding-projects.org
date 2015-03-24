@@ -40,3 +40,4 @@
 | Brian Peterson, Peter Carl | [[Convert Dowd's Code]] | Matlab | need student(s) | | |
 | Islam Sediek | [[Natural language processing]] | HTML , Java , Database | need student(s)| | | 
 | Javier Otegui, Robert Guralnick, Jorge Soberón | [[Biodiversity SNS]] |  | have student| Vijay Barve | | 
+| Roger Bivand, Millo Giovanni | [[Predict methods for spatial econometrics]] | C | have student | Martin Gubri |  |
