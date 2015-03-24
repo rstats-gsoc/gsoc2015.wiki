@@ -1,3 +1,9 @@
+** Update (as of March 24, 2015)
+
+Please note that we are not accepting any more applications for the GSOC project.
+Nevertheless, you may apply for internship opportunities with Plotly by completing the same tests and
+submitting them. Thanks, Marianne
+
 ** Background
 
 [[https://github.com/ropensci/plotly][plotly]] is the official R package for interfacing with the [[https://plot.ly/][plot.ly]] interactive plotting web app. It has been part of the ROpenSci project since 2014. The goal of this GSOC project is to implement more features for the `ggplotly` function. `ggplotly` converts ggplot2 figures into interactive, web-based graph drawn with D3.js. Implementing a more complete ggplotly function is important for useRs who want to share their data and plots on the web using Plotly.
