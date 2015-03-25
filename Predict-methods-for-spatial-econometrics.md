@@ -10,7 +10,7 @@ Unlike spatial statistics, spatial econometrics has not developed well-tried pre
 
 **Context:** R is actually the most advanced platform for estimating spatial econometrics models. Spatial econometrics models are very promising due to the growing amount of geo-data. In this context, a lot of statisticians are estimating models with the hypothesis of independence between observations. This hypothesis in many applications is not found to be valid, and leads to biased and inefficient estimates, because of dependence between spatial  observations. We think improving predictions will be very useful in the application domains of spatial econometrics: house prices, hedonic models, epidemiology, criminology, industrial economy, etc.
 
-**Related work:** There is a project in early alpha version initiated by JS Ay and al. on [GitHub](https://github.com/jsay/spatial-pred-R). This project includes only  BLUP functions for spdep (for the LAG model, see [C.Thomas and al. (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=fr) to see there is a lot more predictors than these ones). There is also some functions missing, like predictors for splm and sphet, and a subset method for spatial weight matrix for the out-of-sample prediction to be more user-friendly. The student can fork this code, but the goal of this GSoC is to go substantially beyond what was implemented over ten years ago, to verify, extend and unify the methods involved.
+**Related work:** There is a project in early alpha version initiated by JS Ay and al. on [GitHub](https://github.com/jsay/spatial-pred-R). This project includes only  BLUP functions for spdep (for the LAG model, see [C.Thomas and al. (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=fr) to see that there many more predictors than these). There is also some functions missing, like predictors for splm and sphet. The student can fork this code, but the goal of this GSoC is to go substantially beyond what was implemented over ten years ago, to verify, extend and unify the methods involved.
 
 **Potential tasks:** 
   * make a review of the literature on in-/out-of-sample predictors for spatial econometrics models (in cross-section, panel, and with heteroskedastic innovations) to see whether the legacy implementation can be revised or should be replaced
@@ -30,7 +30,7 @@ Unlike spatial statistics, spatial econometrics has not developed well-tried pre
 * The estimation of the SARAR model by maximum likelihood is actually broken, try to find out why
 * For the sphet package, try to see what is needed to be in the object returned (and then what needs to be change)
 
-**Mentor:** Roger Bivand [@](mailto:roger {dot} bivand {at} nhh {dot} no) and Millo Giovanni [@](mailto:giovanni {dot} millo {at} generali {dot} com) as backup mentor.
+**Mentor:** Roger Bivand [@](mailto:roger {dot} bivand {at} nhh {dot} no) and Giovanni Millo [@](mailto:giovanni {dot} millo {at} generali {dot} com) as backup mentor.
 
 **References:**
 * Bivand RS (2002). "Spatial Econometrics Functions in R: Classes and Methods." Journal of Geographical Systems, 4, 405-421.
@@ -38,4 +38,4 @@ Unlike spatial statistics, spatial econometrics has not developed well-tried pre
 * Millo G, Piras G (2012). "splm: Spatial Panel Data Models in R." Journal of Statistical Software, 47(1), 1-38.
 *Millo G (2014). "Maximum likelihood estimation of spatially and serially correlated panels with random effects". Computational Statistics & Data Analysis 71 (March), 914-933.
 * Piras G (2010). "sphet: Spatial Models with Heteroskedastic Innovations in R." Journal of Statistical Software, 35(1), 1-21.
-* [Thomas and al. (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=en). "About predictions in spatial autoregressive models: Optimal and almost optimal strategies", TSE Working Paper, n. 13-452, December 18, 2013, revised September 2014.
+* [Thomas-Agnan C, Laurent T, Goulard M (2014)](http://idei.fr/display.php?a=27788&site=TSE&data=TSE&lang=en). "About predictions in spatial autoregressive models: Optimal and almost optimal strategies", TSE Working Paper, n. 13-452, December 18, 2013, revised September 2014.
