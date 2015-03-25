@@ -218,7 +218,7 @@ Examples of tasks, challenges and goals (some may be optional):
 
 Any interested students should get in touch with
 Henrik Bengtsson (<henrik.bengtsson@ucsf.edu>; Google Melange username/id: henrikb) or 
-Héctor Corrada Bravo (<hcorrada@umiacs.umd.edu>)
+Héctor Corrada Bravo (<hcorrada@umiacs.umd.edu>; Google Melange username/id: hcorrada)
 as soon as possible so we can begin work on a more precise project
 proposal with specific goals and
 [target completion dates](https://github.com/rstats-gsoc/gsoc2015/wiki).  If anything is unclear don't hesitate to drop us a message.
