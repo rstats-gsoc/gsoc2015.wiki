@@ -38,6 +38,6 @@
 | Dirk Eddelbuettel, other RcppCore members | [[Extend Rcpp]] | C++ | need student(s) | | |
 | Brian Peterson, Peter Carl, Ross Bennett | [[plot.xts Integration]] || need student(s) | | |
 | Brian Peterson, Peter Carl | [[Convert Dowd's Code]] | Matlab | need student(s) | | |
-| Islam Sediek | [[Natural language processing]] | HTML , Java , Database | need student(s)| | | 
+| Islam Sediek | [[Natural language processing]] | HTML , Java , Database | Have potential Students| | | 
 | Javier Otegui, Robert Guralnick, Jorge Soberón | [[Biodiversity SNS]] |  | have student| Vijay Barve | | 
 | Roger Bivand, Giovanni Millo | [[Predict methods for spatial econometrics]] | C | have student | Martin Gubri |  |
