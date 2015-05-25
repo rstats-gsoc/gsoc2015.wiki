@@ -14,7 +14,7 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 
 ** Status and Timeline
 
-Note that this is an incomplete timeline of just the most relevant entries. For the complete timeline see http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page
+Note that this is an incomplete timeline of just the most relevant entries. For the complete timeline see [[http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page]]
 
 | When           | Who              | What                                                      |
 |----------------+------------------+-----------------------------------------------------------|
