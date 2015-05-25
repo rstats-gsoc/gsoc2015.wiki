@@ -44,4 +44,4 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 - [[http://www.r-project.org/soc11/][2011 on CRAN]].
 
 
-[Mentor summit at Google](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page)
+[[Mentor summit at Google](]http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page)
