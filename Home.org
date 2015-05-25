@@ -31,7 +31,7 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 | 22 Aug 2015    | Students         | Hard pencils down, final evals begin.                     |
 | 28 Aug 2015    | Students/Mentors | Final evals end, final student payment $2750.             |
 | 25 Sept 2015   | Students         | Soft deadline for student code submission.                |
-| 6-7 Nov 2015   | Admins/Mentors   | [[Mentor summit at Google]][http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page]].                        |
+| 6-7 Nov 2015   | Admins/Mentors   | [[Mentor summit at Google][http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page]].                        |
 | 22 Nov 2015    | Admins           | Deadline for requesting $500 per student mentored (regardless of pass/fail).        |
 
 ** Previous GSOC ideas and projects 
