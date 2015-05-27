@@ -1,5 +1,4 @@
-*Students*,
-- after having been accepted into GSOC, and before the GSOC mid-term evaluation deadline, you need to post a link to your current code in the Results column.
+*Students* before the GSOC mid-term evaluation deadline, you need to put your code in some public repository like github or R-Forge, then post a link to your code in the Results column.
 
 *Accepted students:*
 
