@@ -9,35 +9,46 @@
 - before submitting an application, please read the project proposals in the table below, email the mentors with whom you are interested in working, and add links to your completed tests on the relevant wiki pages.
 - after having been accepted into GSOC, and before the GSOC mid-term evaluation deadline, you need to post a link to your current code in the Results column.
 
-| Mentors            | Proposal    | Non-R languages? | Status       | Students | Results |
-|--------------------+-------------+------------------+--------------+----------+---------|
-| NAME1, NAME2       | [[COPY THIS Proposal Template]] |  ||||
-| Sangkyun Lee       | [[sparsecon]] | | have student | Janek Idziak ||
-| Eun-kyung Lee, Di Cook | [[nlmeviz]] | | have student | Nafiz Hamid  ||
-| Di Cook, Michelle Graham, Susan VanderPlas | [[ggenealogy]] | | have student | Lindsay Rutter  | |
-| C Sievert, S VanderPlas, TD Hocking | [[Animint]] | Javascript       | possible student | Jun Cai, Kevin Ferris |         |
-| Gergely Daroczi    | [[pander]]  | markdown, C++    | need student |          |         |
-| John Nash, TD Hocking | [[Stochastic Average Gradient]]  | C | possible student | Xin Zhou | |
-| TD Hocking, H Wickham                   | [[Test timings on Travis]] | git | possible student | Akash Tandon | |
-| [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Bernd Bischl, Michel Lang]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Improving mlr's hyperparameter and tuning system for efficient model selection]] | no | Have potential students. All done. | | |
-| [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Lars Kotthoff, Julia Schiffner, Bernd Bischl (if needed and other projects not selected) ]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Improving mlr's visualisations]] | no |  Have potential students. All done.  | | |
-|  [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Aydin Demircioglu, Bernd Bischl (co-mentor)]]  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Implement several ensemble SVMs in mlr]]  | no | Have potential students. All done.  | | |
-| M Corvellac, C Parmer       | [[ggplotly]] |  | need student  | | |
-|Dirk Eddelbuettel, Ryan Curtin, Drew Schmidt (backup)| [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]] | C++ | need student | Yixuan Qiu (potential student) ||
-| Spedicato, Giorgio A, Christophe Dutang | [[markovchain]] | C++, Rcpp,git | four student candidates | | |
-| Malka Gorfine, Li Hsu | [[Multivariate Survival analysis]] | | possible student | Vinnie Monaco | | 
-| Garrett Dancik, Yuanbin Ru | [[GEO-analysis-with-Shiny]] | | possible student | Jasmine Dumas (potential student)| | 
-| Drew Schmidt, Christian Heckendorf, Wei-Chen Chen | Performance Analysis with [[pbdPAPI]] | | need student | | | 
-| Norm Matloff, Drew Schmidt | [[Rth]]: Parallel R Through Thrust | C++ | possible student | Shyam Venkataraman (potential student)  | | 
-| Henrik Bengtsson, Héctor Corrada Bravo | Subsetted and parallel computations in [[matrixStats]] | C | need student | | |
-| Guy Yollin | [[wrds package]] | | need student | | | 
-| Doug Martin | [[covariance matrix estimators]] | | possible student | Rohit Arora | | 
-| Eric Zivot | [[factorAnalytics]] package | | need student | | | 
-| Chris Jewell, Barry Rowlingson | [[InFER]]: Inference For Epidemic-related Risk | C++, Makefile | need student | | |
-| Perry de Valpine, Chris Paciorek, Duncan Temple Lang | [[statistical algorithms in NIMBLE]] |  | need student | | |
-| Dirk Eddelbuettel, other RcppCore members | [[Extend Rcpp]] | C++ | need student(s) | | |
-| Brian Peterson, Peter Carl, Ross Bennett | [[plot.xts Integration]] || need student(s) | | |
-| Brian Peterson, Peter Carl | [[Convert Dowd's Code]] | Matlab | need student(s) | | |
-| Islam Sediek | [[Natural language processing]] | HTML , Java , Database | Have potential Students| | | 
-| Javier Otegui, Robert Guralnick, Jorge Soberón | [[Biodiversity SNS]] |  | have student| Vijay Barve | | 
-| Roger Bivand, Giovanni Millo | [[Predict methods for spatial econometrics]] | C | have student | Martin Gubri |  |
+*Accepted students:*
+
+| Students                 | Proposal                                                                       | Results                   | Status              | Mentors                                                                                   | Non-R languages? |
+|--------------------------+--------------------------------------------------------------------------------+---------------------------+---------------------+-------------------------------------------------------------------------------------------+------------------|
+| Akash Tandon             | [[Test timings on Travis]]                                                         |                           |                     | TD Hocking, H Wickham                                                                     | git              |
+| Dinesh                   | [[Convert Dowd's Code]]                                                            |                           |                     | Brian Peterson, Peter Carl                                                                | Matlab           |
+| Dongcan Jiang            | Subsetted and parallel computations in [[matrixStats]]                             |                           |                     | Henrik Bengtsson, Héctor Corrada Bravo                                                    | C                |
+| Dootika Vats             | Cov Matrix Estimation for MCMC                                                 |                           |                     | Spedicato, Giorgio A, Christophe Dutang                                                   | C++, Rcpp,git    |
+| Framartin (Martin Gubri) | [[Predict methods for spatial econometrics]]                                       |                           |                     | Roger Bivand, Giovanni Millo                                                              | C                |
+| Ishmael Belghazi         | [[Stochastic Average Gradient]]                                                    |                           |                     | John Nash, TD Hocking                                                                     | C                |
+| Jasmine Dumas            | [[GEO-analysis-with-Shiny]]                                                        |                           |                     | Garrett Dancik, Yuanbin Ru                                                                |                  |
+| Vinnie Monaco            | [[Multivariate Survival analysis]]                                                 |                           |                     | Malka Gorfine, Li Hsu                                                                     |                  |
+| Kerschke                 | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Improving mlr's hyperparameter and tuning system for efficient model selection]] |                           |                     | [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Bernd Bischl, Michel Lang]]                                                                 | no               |
+| Kevin Ferris             | [[Animint]]                                                                        | [[https://github.com/tdhock/animint][animint package on github]] |                     | C Sievert, S VanderPlas, TD Hocking                                                       | Javascript       |
+| Nafiz Hamid              | [[nlmeviz]]                                                                        |                           |                     | Eun-kyung Lee, Di Cook                                                                    |                  |
+| Nick Michaud             | [[statistical algorithms in NIMBLE]]                                               |                           |                     | Perry de Valpine, Chris Paciorek, Duncan Temple Lang                                      |                  |
+| Rohit Arora              | [[covariance matrix estimators]]                                                   |                           |                     | Doug Martin                                                                               |                  |
+| Roman Tsegelskyi         | [[pander]]                                                                         |                           |                     | Gergely Daroczi                                                                           | markdown, C++    |
+| Sangeetha Srinivasan     | [[factorAnalytics]] package                                                        |                           |                     | Eric Zivot                                                                                |                  |
+| Tae Seung Kang           | [[markovchain]]                                                                    |                           |                     | Spedicato, Giorgio A, Christophe Dutang                                                   | C++, Rcpp,git    |
+| Tong He                  | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Implement several ensemble SVMs in mlr]]                                         |                           | student dropped out | [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Aydin Demircioglu, Bernd Bischl (co-mentor)]]                                               | no               |
+| Jun Cai (Tony Tsai)      | [[Animint]]                                                                        | [[https://github.com/tdhock/animint][animint package on github]] |                     | C Sievert, S VanderPlas, TD Hocking                                                       | Javascript       |
+| Vijay Barve              | [[Biodiversity SNS]]                                                               |                           |                     | Javier Otegui, Robert Guralnick, Jorge Soberón                                            |                  |
+| Wouter                   | [[wrds package]]                                                                   |                           |                     | Guy Yollin                                                                                |                  |
+| Xavier Valls             | Risk + Asset Allocation                                                        |                           |                     | Peter Carl, Brian Peterson                                                                |                  |
+| Xingguo                  | SDCA                                                                           |                           |                     | Daniel Vainsencher, tourzhao                                                              |                  |
+| Yixuan Qiu               | [[Cpp Version of ARPACK and Integration with (Rcpp)Armadillo]]                     |                           |                     | Dirk Eddelbuettel, Ryan Curtin, Drew Schmidt (backup)                                     | C++              |
+| Zachary Jones            | [[https://github.com/berndbischl/mlr/wiki/mlr-GSOC-2015-Proposal][Improving mlr's visualisations]]                                                 |                           |                     | [[https://github.com/berndbischl/mlr/wiki/GSOC-2015:-Your-Mentors][Lars Kotthoff, Julia Schiffner, Bernd Bischl (if needed and other projects not selected) ]] | no               |
+
+*Other project ideas:*
+
+| Proposal                                   | Mentors                                           | Non-R languages?     |
+|--------------------------------------------+---------------------------------------------------+----------------------|
+| [[COPY THIS Proposal Template]]                |                                                   |                      |
+| [[ggplotly]]                                   | M Corvellac, C Parmer                             |                      |
+| [[Extend Rcpp]]                                | Dirk Eddelbuettel, other RcppCore members         | C++                  |
+| Performance Analysis with [[pbdPAPI]]          | Drew Schmidt, Christian Heckendorf, Wei-Chen Chen |                      |
+| [[Rth]]: Parallel R Through Thrust             | Norm Matloff, Drew Schmidt                        | C++                  |
+| [[InFER]]: Inference For Epidemic-related Risk | Chris Jewell, Barry Rowlingson                    | C++, Makefile        |
+| [[plot.xts Integration]]                       | Brian Peterson, Peter Carl, Ross Bennett          |                      |
+| [[Natural language processing]]                | Islam Sediek                                      | HTML, Java, Database |
+| [[ggenealogy]]                                 | Di Cook, Michelle Graham, Susan VanderPlas        |                      |
+| [[sparsecon]]                                  | Sangkyun Lee                                      |                      |
